@@ -1,0 +1,1202 @@
+order_id,order_datetime,customer_ref,order_source,payment_method,payment_status,order_status,fulfillment_method,total_items,items_subtotal,addons_subtotal,total_amount,data_origin
+ABT-SYN-00001,2026-11-04 01:06:01,CUS-SYN-0387,online,QRIS,Dibayar,Selesai,Kurir,2,35000,9000,44000,synthetic
+ABT-SYN-00002,2026-11-17 11:37:06,CUS-SYN-0222,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,26000,0,26000,synthetic
+ABT-SYN-00003,2026-11-12 03:16:53,CUS-SYN-0234,online,QRIS,Dibayar,Selesai,Kurir,1,15000,0,15000,synthetic
+ABT-SYN-00004,2026-11-15 01:17:56,CUS-SYN-0065,online,QRIS,Dibayar,Selesai,Kurir,3,46000,0,46000,synthetic
+ABT-SYN-00005,2026-11-08 11:22:02,CUS-SYN-0342,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,30000,0,30000,synthetic
+ABT-SYN-00006,2026-11-14 08:48:24,CUS-SYN-0335,,QRIS,Dibayar,Selesai,Kurir,1,21000,0,21000,synthetic
+ABT-SYN-00007,2026-11-30 08:47:45,CUS-SYN-0108,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,18000,5000,23000,synthetic
+ABT-SYN-00008,2026-11-13 11:17:41,CUS-SYN-0204,offline,QRIS,Dibayar, diprosess ,Diambil di outlet,2,37000,4000,41000,synthetic
+ABT-SYN-00009,2026-11-06 07:30:48,CUS-SYN-0191,online,QRIS,Dibayar,Diproses,Kurir,4,59000,0,59000,synthetic
+ABT-SYN-00010,2026-11-23 03:00:07,CUS-SYN-0137,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,46000,5000,52000,synthetic
+ABT-SYN-00011,2026-11-20 22:57:06,CUS-SYN-0217,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00012,2026-11-20 21:02:36,CUS-SYN-0073,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,8000,0,8000,synthetic
+ABT-SYN-00013,2026-11-05 21:06:33,CUS-SYN-0480,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,43000,12000,55000,synthetic
+ABT-SYN-00014,2026-11-17 09:46:43,CUS-SYN-0071,online,QRIS,Dibayar,Selesai,Kurir,3,51000,0,51000,synthetic
+ABT-SYN-00015,2026-11-05 13:52:20,CUS-SYN-0278,online,QRIS,Dibayar,Selesai,Kurir,1,14000,9000,23000,synthetic
+ABT-SYN-00016,2026-11-29 23:20:48,CUS-SYN-0497,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,35000,0,35000,synthetic
+ABT-SYN-00017,2026-11-27 12:36:40,CUS-SYN-0048,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,38000,0,38000,synthetic
+ABT-SYN-00018,2026-11-23 09:56:41,CUS-SYN-0090,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,54000,0,54000,synthetic
+ABT-SYN-00019,2026-11-28 17:44:39,CUS-SYN-0348,online,QRIS,Dibayar,Selesai,Kurir,2,38000,0,38000,synthetic
+ABT-SYN-00020,2026-11-30 01:59:46,CUS-SYN-0151,online,QRIS,Dibayar,Selesai,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00021,2026-11-22 17:23:20,CUS-SYN-0071,online,Tunai,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,30000,5000,35000,synthetic
+ABT-SYN-00022,2026-11-15 01:20:47,CUS-SYN-0117,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,14000,4000,18000,synthetic
+ABT-SYN-00023,2026-11-17 01:25:43,CUS-SYN-0124,online,QRIS,Dibayar,Dibayar,Kurir,2,38000,0,38000,synthetic
+ABT-SYN-00024,2026-11-28 14:49:00,CUS-SYN-0072,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00025,2026-11-25 21:30:46,CUS-SYN-0027,online,QRIS,Dibayar,Selesai,Kurir,2,23000,0,23000,synthetic
+ABT-SYN-00026,2026-11-20 08:17:39,CUS-SYN-0286,online,QRIS,Dibayar,Diproses,Kurir,3,39000,17000,56000,synthetic
+ABT-SYN-00027,2026-11-18 11:36:38,CUS-SYN-0390,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00028,2026-11-21 15:07:08,CUS-SYN-0320,online,QRIS,Dibayar,Diproses,Kurir,1,15000,0,15000,synthetic
+ABT-SYN-00029,2026-11-06 19:19:17,CUS-SYN-0343,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,4000,4000,8000,synthetic
+ABT-SYN-00030,2026-11-23 23:45:44,CUS-SYN-0317,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,18000,5000,23000,synthetic
+ABT-SYN-00031,2026-11-16 19:55:18,CUS-SYN-0468,online,QRIS,Dibayar,Selesai,Kurir,2,31000,5000,36000,synthetic
+ABT-SYN-00032,2026-11-05 05:26:36,CUS-SYN-0283,online,QRIS,Dibayar,Selesai,Kurir,2,28000,0,28000,synthetic
+ABT-SYN-00033,2026-11-24 13:40:14,CUS-SYN-0059,online,QRIS,Dibayar,Selesai,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00034,2026-11-24 20:13:21,CUS-SYN-0183,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,15000,12000,27000,synthetic
+ABT-SYN-00035,2026-11-12 01:04:24,CUS-SYN-0391,online,QRIS,Dibayar,Selesai,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-00036,2026-11-15 12:04:03,CUS-SYN-0295,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00037,2026-11-16 14:29:49,CUS-SYN-0460,offline,QRIS,Gagal,Dibatalkan,Diambil di outlet,4,33000,5000,38000,synthetic
+ABT-SYN-00038,2026-11-19 18:41:01,CUS-SYN-0046,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,33000,0,33000,synthetic
+ABT-SYN-00039,2026-11-06 00:31:20,CUS-SYN-0026,online,QRIS,Dibayar,Dibayar,Diambil di outlet,3,42000,0,42000,synthetic
+ABT-SYN-00040,2026-11-14 20:31:45,CUS-SYN-0101,online,QRIS,Dibayar,Selesai,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00041,2026-11-04 08:41:10,CUS-SYN-0355,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00042,2026-11-12 08:24:27,CUS-SYN-0046,online,Tunai,Dibayar,Selesai,Kurir,2,38000,0,38000,synthetic
+ABT-SYN-00043,2026-11-13 17:47:11,CUS-SYN-0290,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00044,2026-11-05 05:26:27,CUS-SYN-0060,online,QRIS,Dibayar,Selesai,Kurir,2,29000,0,29000,synthetic
+ABT-SYN-00045,2026-11-28 12:45:47,CUS-SYN-0019,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,57000,0,57000,synthetic
+ABT-SYN-00046,2026-11-17 00:28:20,CUS-SYN-0314,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,4,67000,0,67000,synthetic
+ABT-SYN-00047,2026-11-27 00:02:38,CUS-SYN-0421,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,42000,0,42000,synthetic
+ABT-SYN-00048,2026-11-08 11:16:15,CUS-SYN-0301,online,QRIS,Gagal,Dibatalkan,Kurir,2,39000,5000,44000,synthetic
+ABT-SYN-00049,2026-11-21 07:11:49,CUS-SYN-0105,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,12000,0,12000,synthetic
+ABT-SYN-00050,2026-11-16 05:33:06,CUS-SYN-0225,online,QRIS,Dibayar,Selesai,Kurir,2,46000,0,46000,synthetic
+ABT-SYN-00051,2026-11-20 00:53:20,CUS-SYN-0117,online,QRIS,Dibayar,Diproses,Kurir,1,4000,5000,9000,synthetic
+ABT-SYN-00052,2026-11-24 19:40:15,CUS-SYN-0382,online,QRIS,Dibayar,Selesai,Kurir,2,32000,0,32000,synthetic
+ABT-SYN-00053,2026-11-14 02:37:17,CUS-SYN-0455,online,QRIS,Dibayar,Selesai,Kurir,2,30000,5000,35000,synthetic
+ABT-SYN-00054,2026-11-01 16:02:33,CUS-SYN-0170,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,19000,4000,23000,synthetic
+ABT-SYN-00055,2026-11-22 10:25:53,CUS-SYN-0491,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,36000,4000,40000,synthetic
+ABT-SYN-00056,2026-11-20 13:19:08,CUS-SYN-0277,offline,Tunai,Gagal,Dibatalkan,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00057,2026-11-01 13:19:54,CUS-SYN-0062,online,QRIS,Gagal,Dibatalkan,Kurir,1,10000,5000,15000,synthetic
+ABT-SYN-00058,2026-11-07 22:54:11,CUS-SYN-0278,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,1,19000,5000,24000,synthetic
+ABT-SYN-00059,2026-11-20 18:31:04,CUS-SYN-0387,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,2,36000,0,36000,synthetic
+ABT-SYN-00060,2026-11-29 10:51:53,CUS-SYN-0258,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,29000,0,29000,synthetic
+ABT-SYN-00061,2026-11-22 07:42:56,CUS-SYN-0296,online,QRIS,Dibayar,Diproses,Kurir,2,32000,9000,41000,synthetic
+ABT-SYN-00062,2026-11-17 03:39:25,CUS-SYN-0069,online,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,48000,0,48000,synthetic
+ABT-SYN-00063,2026-11-29 18:56:34,CUS-SYN-0318,online,QRIS,Dibayar,Selesai,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00064,2026-11-27 15:50:50,CUS-SYN-0455,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,21000,9000,30000,synthetic
+ABT-SYN-00065,2026-11-08 19:10:31,CUS-SYN-0396,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,42000,5000,47000,synthetic
+ABT-SYN-00066,2026-11-13 23:59:32,CUS-SYN-0327,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,3,63000,0,63000,synthetic
+ABT-SYN-00067,2026-11-26 12:21:14,CUS-SYN-0056,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00068,2026-11-13 15:14:55,CUS-SYN-0432,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,25000,0,25000,synthetic
+ABT-SYN-00069,2026-11-26 20:20:01,CUS-SYN-0342,online,QRIS,Dibayar,Selesai,Kurir,3,61000,0,61000,synthetic
+ABT-SYN-00070,2026-11-28 21:33:16,CUS-SYN-0095,online,QRIS,Dibayar,Selesai,Kurir,1,4000,4000,8000,synthetic
+ABT-SYN-00071,2026-11-14 21:40:51,CUS-SYN-0082,offline,Tunai,Dibayar,Selesai,Diambil di outlet,3,54000,0,54000,synthetic
+ABT-SYN-00072,2026-11-23 01:02:11,CUS-SYN-0407,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00073,2026-11-12 17:01:03,CUS-SYN-0010,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,33000,0,33000,synthetic
+ABT-SYN-00074,2026-11-24 19:36:54,CUS-SYN-0254,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,38000,9000,47000,synthetic
+ABT-SYN-00075,2026-11-22 16:10:47,CUS-SYN-0026,online,QRIS,Dibayar,Dibayar,Kurir,2,42000,0,42000,synthetic
+ABT-SYN-00076,2026-11-19 16:07:01,CUS-SYN-0306,online,QRIS,Dibayar,Selesai,Kurir,2,24000,4000,28000,synthetic
+ABT-SYN-00077,2026-11-14 00:36:09,CUS-SYN-0204,online,QRIS,Dibayar,Diproses,Kurir,3,37000,8000,45000,synthetic
+ABT-SYN-00078,2026-11-04 00:45:43,CUS-SYN-0371,offline,Tunai,Dibayar,Diproses,Diambil di outlet,2,20000,5000,25000,synthetic
+ABT-SYN-00079,2026-11-07 14:42:51,CUS-SYN-0490,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,14000,12000,26000,synthetic
+ABT-SYN-00080,2026-11-16 06:31:32,CUS-SYN-0234,online,QRIS,Dibayar,Diproses,Kurir,2,18000,12000,30000,synthetic
+ABT-SYN-00081,2026-11-11 13:04:44,CUS-SYN-0140,online,QRIS,Dibayar,Diproses,Kurir,2,28000,4000,32000,synthetic
+ABT-SYN-00082,2026-11-27 10:42:50,CUS-SYN-0056,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,14000,0,14000,synthetic
+ABT-SYN-00083,2026-11-07 23:12:33,CUS-SYN-0277,online,QRIS,Dibayar,Diproses,Kurir,2,46000,5000,51000,synthetic
+ABT-SYN-00084,2026-11-23 05:02:49,CUS-SYN-0149,online,QRIS,Dibayar,Diproses,Kurir,4,56000,0,56000,synthetic
+ABT-SYN-00085,2026-11-06 20:57:32,CUS-SYN-0123,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00086,2026-11-10 03:22:22,CUS-SYN-0081,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00087,2026-11-12 01:29:32,CUS-SYN-0066,online,QRIS,Gagal,Dibatalkan,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00088,2026-11-27 04:08:37,CUS-SYN-0016,online,QRIS,Dibayar,Selesai,Kurir,1,14000,9000,23000,synthetic
+ABT-SYN-00089,2026-11-26 03:19:20,CUS-SYN-0077,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,52000,8000,60000,synthetic
+ABT-SYN-00090,2026-11-23 15:02:55,CUS-SYN-0002,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00091,2026-11-05 22:17:39,CUS-SYN-0461,online,QRIS,Dibayar,Selesai,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00092,2026-11-04 02:07:17,CUS-SYN-0340,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,24000,9000,33000,synthetic
+ABT-SYN-00093,2026-11-13 00:42:52,CUS-SYN-0202,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00094,2026-11-15 02:18:29,CUS-SYN-0221,online,QRIS,Dibayar,Selesai,Kurir,1,21000,12000,33000,synthetic
+ABT-SYN-00095,2026-11-23 13:07:51,CUS-SYN-0124,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,36000,0,36000,synthetic
+ABT-SYN-00096,2026-11-29 17:07:48,CUS-SYN-0272,offline,Tunai,Dibayar,Diproses,Diambil di outlet,2,31000,0,31000,synthetic
+ABT-SYN-00097,2026-11-17 07:14:33,CUS-SYN-0201,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,35000,0,35000,synthetic
+ABT-SYN-00098,2026-11-25 06:03:56,CUS-SYN-0123,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,30000,5000,35000,synthetic
+ABT-SYN-00099,2026-11-10 09:54:17,CUS-SYN-0129,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,5000,24000,synthetic
+ABT-SYN-00100,2026-11-08 07:48:27,CUS-SYN-0070,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,12000,35000,synthetic
+ABT-SYN-00101,2026-11-09 22:46:28,CUS-SYN-0491,online,QRIS,Dibayar,Selesai,Kurir,2,23000,4000,27000,synthetic
+ABT-SYN-00102,2026-11-10 02:37:15,CUS-SYN-0344,offline,Tunai,Gagal,Dibatalkan,Diambil di outlet,1,19000,9000,28000,synthetic
+ABT-SYN-00103,2026-11-06 15:43:43,CUS-SYN-0213,online,QRIS,Dibayar,Selesai,Kurir,3,56000,0,56000,synthetic
+ABT-SYN-00104,2026-11-07 22:55:29,CUS-SYN-0447,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00105,2026-11-26 11:27:16,CUS-SYN-0388,online,QRIS,Dibayar,Diproses,Kurir,3,22000,0,22000,synthetic
+ABT-SYN-00106,2026-11-17 11:44:13,CUS-SYN-0369,online,QRIS,Dibayar,Selesai,Kurir,1,23000,5000,28000,synthetic
+ABT-SYN-00107,2026-11-23 19:07:48,CUS-SYN-0043,online,QRIS,Dibayar,Selesai,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00108,2026-11-06 19:49:54,CUS-SYN-0438,offline,Tunai,Dibayar,Diproses,Diambil di outlet,2,37000,5000,42000,synthetic
+ABT-SYN-00109,2026-11-15 02:08:53,CUS-SYN-0014,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,18000,0,18000,synthetic
+ABT-SYN-00110,2026-11-06 04:52:51,CUS-SYN-0158,online,QRIS,Dibayar,Diproses,Diambil di outlet,3,59000,0,59000,synthetic
+ABT-SYN-00111,2026-11-26 04:12:50,CUS-SYN-0468,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00112,2026-11-16 18:39:34,CUS-SYN-0089,online,QRIS,Dibayar,Dibayar,Kurir,1,21000,0,21000,synthetic
+ABT-SYN-00113,2026-11-25 00:23:39,CUS-SYN-0445,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,38000,5000,43000,synthetic
+ABT-SYN-00114,2026-11-21 19:14:10,CUS-SYN-0264,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,5,81000,8000,89000,synthetic
+ABT-SYN-00115,2026-11-15 06:24:35,CUS-SYN-0065,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,8000,0,8000,synthetic
+ABT-SYN-00116,2026-11-25 00:04:36,CUS-SYN-0317,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,14000,4000,18000,synthetic
+ABT-SYN-00117,2026-11-12 07:27:41,CUS-SYN-0161,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,5000,28000,synthetic
+ABT-SYN-00118,2026-11-16 22:00:43,CUS-SYN-0414,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,3,39000,5000,44000,synthetic
+ABT-SYN-00119,2026-11-11 07:15:01,CUS-SYN-0372,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,2,12000,0,12000,synthetic
+ABT-SYN-00120,2026-11-21 05:08:25,CUS-SYN-0081,offline,QRIS,Dibayar,Selesai,Diambil di outlet,4,45000,4000,49000,synthetic
+ABT-SYN-00121,2026-11-08 14:49:43,CUS-SYN-0283,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,38000,5000,43000,synthetic
+ABT-SYN-00122,2026-11-22 05:12:50,CUS-SYN-0152,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,41000,0,41000,synthetic
+ABT-SYN-00123,2026-11-18 12:54:58,CUS-SYN-0231,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,10000,12000,22000,synthetic
+ABT-SYN-00124,2026-11-08 15:20:00,CUS-SYN-0041,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,19000,17000,36000,synthetic
+ABT-SYN-00125,2026-11-07 09:50:08,CUS-SYN-0353,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,23000,8000,31000,synthetic
+ABT-SYN-00126,2026-11-24 18:32:13,CUS-SYN-0223,online,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,7,82000,10000,92000,synthetic
+ABT-SYN-00127,2026-11-10 06:14:32,CUS-SYN-0273,online,QRIS,Dibayar,Selesai,Kurir,1,15000,0,15000,synthetic
+ABT-SYN-00128,2026-11-04 18:39:12,CUS-SYN-0045,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00129,2026-11-09 17:50:03,CUS-SYN-0488,online,QRIS,Gagal,Dibatalkan,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00130,2026-11-05 18:55:18,CUS-SYN-0098,online,QRIS,Dibayar,Diproses,Kurir,3,40000,0,40000,synthetic
+ABT-SYN-00131,2026-11-15 07:39:44,CUS-SYN-0113,online,QRIS,Dibayar,Selesai,Kurir,1,21000,4000,25000,synthetic
+ABT-SYN-00132,2026-11-25 05:15:03,CUS-SYN-0115,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00133,2026-11-02 08:15:14,CUS-SYN-0255,online,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,14000,5000,19000,synthetic
+ABT-SYN-00134,2026-11-19 00:42:11,CUS-SYN-0491,online,QRIS,Dibayar,Selesai,Kurir,3,44000,4000,48000,synthetic
+ABT-SYN-00135,2026-11-14 05:31:37,CUS-SYN-0332,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,30000,5000,35000,synthetic
+ABT-SYN-00136,2026-11-12 19:29:35,CUS-SYN-0100,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,38000,0,38000,synthetic
+ABT-SYN-00137,2026-11-09 17:51:40,CUS-SYN-0099,online,QRIS,Dibayar,Selesai,Kurir,1,8000,0,8000,synthetic
+ABT-SYN-00138,2026-11-12 21:04:46,CUS-SYN-0137,online,QRIS,Dibayar,Dibayar,Kurir,1,16000,4000,20000,synthetic
+ABT-SYN-00139,2026-11-14 08:38:08,CUS-SYN-0411,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00140,2026-11-12 04:24:21,CUS-SYN-0066,online,QRIS,Dibayar,Selesai,Kurir,6,68000,9000,77000,synthetic
+ABT-SYN-00141,2026-11-23 19:28:26,CUS-SYN-0041,online,QRIS,Dibayar,Selesai,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-00142,2026-11-07 05:07:26,CUS-SYN-0397,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,36000,8000,44000,synthetic
+ABT-SYN-00143,2026-11-19 12:31:30,CUS-SYN-0149,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00144,2026-11-23 05:05:18,CUS-SYN-0088,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,36000,0,36000,synthetic
+ABT-SYN-00145,2026-11-29 16:57:29,CUS-SYN-0139,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00146,2026-11-23 03:40:52,CUS-SYN-0418,online,QRIS,Gagal,Dibatalkan,Kurir,1,23000,5000,28000,synthetic
+ABT-SYN-00147,2026-11-05 13:13:00,CUS-SYN-0198,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,28000,5000,33000,synthetic
+ABT-SYN-00148,2026-11-05 08:55:25,CUS-SYN-0492,online,QRIS,Dibayar,Selesai,Kurir,2,33000,0,33000,synthetic
+ABT-SYN-00149,2026-11-08 10:15:18,CUS-SYN-0145,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,21000,9000,30000,synthetic
+ABT-SYN-00150,2026-11-13 06:49:46,CUS-SYN-0424,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,20000,5000,25000,synthetic
+ABT-SYN-00151,2026-11-16 19:46:44,CUS-SYN-0026,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,32000,4000,36000,synthetic
+ABT-SYN-00152,2026-11-03 02:05:48,CUS-SYN-0439,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,21000,0,21000,synthetic
+ABT-SYN-00153,2026-11-16 07:08:00,CUS-SYN-0292,online,QRIS,Dibayar,Selesai,Kurir,4,74000,12000,86000,synthetic
+ABT-SYN-00154,2026-11-06 00:49:31,CUS-SYN-0493,online,QRIS,Gagal,Dibatalkan,Kurir,2,28000,0,28000,synthetic
+ABT-SYN-00155,2026-11-16 15:12:57,CUS-SYN-0394,online,Tunai,Dibayar,Selesai,Kurir,1,18000,5000,23000,synthetic
+ABT-SYN-00156,2026-11-14 20:00:24,CUS-SYN-0111,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00157,2026-11-13 16:22:22,CUS-SYN-0473,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,33000,0,33000,synthetic
+ABT-SYN-00158,2026-11-24 20:26:21,CUS-SYN-0116,online,QRIS,Dibayar,Selesai,Kurir,1,14000,5000,19000,synthetic
+ABT-SYN-00159,2026-11-01 22:14:01,CUS-SYN-0445,offline,QRIS,Dibayar,Diproses,Diambil di outlet,3,37000,0,37000,synthetic
+ABT-SYN-00160,2026-11-03 05:19:21,CUS-SYN-0495,online,QRIS,Dibayar,Selesai,Kurir,2,28000,0,28000,synthetic
+ABT-SYN-00161,2026-11-22 04:07:55,CUS-SYN-0174,online,QRIS,Dibayar,Diproses,Kurir,1,4000,12000,16000,synthetic
+ABT-SYN-00162,2026-11-27 09:11:55,CUS-SYN-0039,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,35000,4000,39000,synthetic
+ABT-SYN-00163,2026-11-05 23:40:14,CUS-SYN-0312,online,QRIS,Dibayar,Dibayar,Kurir,1,15000,0,15000,synthetic
+ABT-SYN-00164,2026-11-11 03:46:30,CUS-SYN-0221,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,46000,0,46000,synthetic
+ABT-SYN-00165,2026-11-20 07:55:31,CUS-SYN-0301,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,45000,0,45000,synthetic
+ABT-SYN-00166,2026-11-20 10:50:38,CUS-SYN-0216,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,10000,4000,14000,synthetic
+ABT-SYN-00167,2026-11-13 01:28:08,CUS-SYN-0321,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,32000,9000,41000,synthetic
+ABT-SYN-00168,2026-11-21 12:19:45,CUS-SYN-0132,online,Tunai,Dibayar,Selesai,Kurir,3,56000,0,56000,synthetic
+ABT-SYN-00169,2026-11-29 01:38:46,CUS-SYN-0220,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,35000,4000,39000,synthetic
+ABT-SYN-00170,2026-11-21 09:45:04,CUS-SYN-0375,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,5000,28000,synthetic
+ABT-SYN-00171,2026-11-30 04:05:47,CUS-SYN-0159,online,QRIS,Dibayar,Dibayar,Diambil di outlet,2,38000,0,38000,synthetic
+ABT-SYN-00172,2026-11-16 16:53:38,CUS-SYN-0304,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,46000,0,46000,synthetic
+ABT-SYN-00173,2026-11-21 11:57:31,CUS-SYN-0076,online,QRIS,Dibayar,Selesai,Kurir,1,21000,0,21000,synthetic
+ABT-SYN-00174,2026-11-23 05:28:47,CUS-SYN-0113,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,52000,0,52000,synthetic
+ABT-SYN-00175,2026-11-26 21:21:27,CUS-SYN-0238,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,46000,17000,63000,synthetic
+ABT-SYN-00176,2026-11-17 02:32:35,CUS-SYN-0009,offline,Tunai,Dibayar,Selesai,Diambil di outlet,4,53000,0,53000,synthetic
+ABT-SYN-00177,2026-11-20 05:10:54,CUS-SYN-0286,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,9000,23000,synthetic
+ABT-SYN-00178,2026-11-29 23:47:18,CUS-SYN-0088,online,QRIS,Dibayar,Diproses,Kurir,2,19000,10000,29000,synthetic
+ABT-SYN-00179,2026-11-20 09:18:53,CUS-SYN-0494,online,QRIS,Dibayar,Dibayar,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00180,2026-11-02 04:03:41,CUS-SYN-0423,online,QRIS,Gagal,Dibatalkan,Kurir,2,29000,0,29000,synthetic
+ABT-SYN-00181,2026-11-06 22:16:10,CUS-SYN-0344,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,21000,4000,25000,synthetic
+ABT-SYN-00182,2026-11-11 02:23:29,CUS-SYN-0326,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,29000,0,29000,synthetic
+ABT-SYN-00183,2026-11-23 16:50:47,CUS-SYN-0173,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00184,2026-11-24 02:09:20,CUS-SYN-0394,offline,Tunai,Gagal,Dibatalkan,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00185,2026-11-24 19:09:37,CUS-SYN-0169,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,42000,0,42000,synthetic
+ABT-SYN-00186,2026-11-01 23:09:54,CUS-SYN-0066,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,10000,9000,19000,synthetic
+ABT-SYN-00187,2026-11-22 19:18:28,CUS-SYN-0430,online,QRIS,Dibayar,Selesai,Kurir,3,63000,0,63000,synthetic
+ABT-SYN-00188,2026-11-16 08:25:04,CUS-SYN-0338,online,QRIS,Dibayar,Selesai,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-00189,2026-11-02 15:39:47,CUS-SYN-0451,online,QRIS,Dibayar,Diproses,Kurir,3,54000,5000,59000,synthetic
+ABT-SYN-00190,2026-11-21 14:23:04,CUS-SYN-0497,online,QRIS,Dibayar,Diproses,Kurir,2,38000,0,38000,synthetic
+ABT-SYN-00191,2026-11-09 00:59:05,CUS-SYN-0020,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,15000,0,15000,synthetic
+ABT-SYN-00192,2026-11-11 11:34:21,CUS-SYN-0164,online,QRIS,Dibayar,Selesai,Diambil di outlet,5,64000,0,64000,synthetic
+ABT-SYN-00193,2026-11-05 00:08:12,CUS-SYN-0384,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00194,2026-11-09 13:31:56,CUS-SYN-0329,online,QRIS,Dibayar,Selesai,Kurir,1,21000,0,21000,synthetic
+ABT-SYN-00195,2026-11-20 20:04:34,CUS-SYN-0225,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00196,2026-11-23 05:27:22,CUS-SYN-0252,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,28000,0,28000,synthetic
+ABT-SYN-00197,2026-11-21 03:19:05,CUS-SYN-0485,offline,Tunai,Dibayar,Diproses,Diambil di outlet,2,46000,5000,51000,synthetic
+ABT-SYN-00198,2026-11-06 07:22:35,CUS-SYN-0465,online,QRIS,Dibayar,Selesai,Kurir,2,33000,0,33000,synthetic
+ABT-SYN-00199,2026-11-13 04:41:10,CUS-SYN-0469,offline,QRIS,Dibayar,Selesai,Diambil di outlet,4,83000,0,83000,synthetic
+ABT-SYN-00200,2026-11-10 16:20:03,CUS-SYN-0437,online,QRIS,Dibayar,Selesai,Diambil di outlet,4,57000,0,57000,synthetic
+ABT-SYN-00201,2026-11-15 11:41:14,CUS-SYN-0353,online,QRIS,Dibayar,Selesai,Kurir,1,10000,9000,19000,synthetic
+ABT-SYN-00202,2026-11-29 01:39:43,CUS-SYN-0185,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,23000,4000,27000,synthetic
+ABT-SYN-00203,2026-11-08 14:50:46,CUS-SYN-0173,online,QRIS,Dibayar,Selesai,Kurir,2,20000,0,20000,synthetic
+ABT-SYN-00204,2026-11-22 08:39:10,CUS-SYN-0215,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00205,2026-11-03 19:14:56,CUS-SYN-0362,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,23000,4000,27000,synthetic
+ABT-SYN-00206,2026-11-15 19:16:33,CUS-SYN-0211,online,QRIS,Dibayar,Diproses,Kurir,4,85000,4000,89000,synthetic
+ABT-SYN-00207,2026-11-07 17:45:34,CUS-SYN-0154,online,QRIS,Dibayar,Dibayar,Kurir,2,26000,0,26000,synthetic
+ABT-SYN-00208,2026-11-04 03:19:21,CUS-SYN-0163,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,3,57000,4000,61000,synthetic
+ABT-SYN-00209,2026-11-19 13:07:59,CUS-SYN-0460,online,QRIS,Dibayar,Diproses,Kurir,4,73000,0,73000,synthetic
+ABT-SYN-00210,2026-11-23 02:21:21,CUS-SYN-0215,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,23000,5000,28000,synthetic
+ABT-SYN-00211,2026-11-01 15:38:13,CUS-SYN-0362,online,QRIS,Dibayar,Dibayar,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-00212,2026-11-24 00:55:17,CUS-SYN-0214,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00213,2026-11-04 07:27:57,CUS-SYN-0444,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00214,2026-11-21 22:14:01,CUS-SYN-0153,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,19000,5000,24000,synthetic
+ABT-SYN-00215,2026-11-14 06:45:17,CUS-SYN-0076,online,QRIS,Gagal,Dibatalkan,Kurir,1,16000,5000,21000,synthetic
+ABT-SYN-00216,2026-11-26 06:56:17,CUS-SYN-0180,online,QRIS,Dibayar,Diproses,Kurir,1,14000,5000,19000,synthetic
+ABT-SYN-00217,2026-11-15 04:46:21,CUS-SYN-0447,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,10000,8000,18000,synthetic
+ABT-SYN-00218,2026-11-28 11:15:55,CUS-SYN-0244,online,QRIS,Dibayar,Selesai,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-00219,2026-11-05 22:19:19,CUS-SYN-0451,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,20000,12000,32000,synthetic
+ABT-SYN-00220,2026-11-03 03:51:28,CUS-SYN-0294,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00221,2026-11-26 02:33:15,CUS-SYN-0286,online,QRIS,Dibayar,Selesai,Kurir,2,34000,5000,39000,synthetic
+ABT-SYN-00222,2026-11-04 11:57:09,CUS-SYN-0137,online,QRIS,Dibayar,Selesai,Kurir,2,32000,4000,36000,synthetic
+ABT-SYN-00223,2026-11-10 03:11:32,CUS-SYN-0170,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00224,2026-11-28 11:34:02,CUS-SYN-0473,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,32000,0,32000,synthetic
+ABT-SYN-00225,2026-11-28 14:54:17,CUS-SYN-0305,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,51000,0,51000,synthetic
+ABT-SYN-00226,2026-11-19 21:30:29,CUS-SYN-0342,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,3,42000,0,42000,synthetic
+ABT-SYN-00227,2026-11-22 02:23:05,CUS-SYN-0117,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00228,2026-11-24 03:28:21,CUS-SYN-0314,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,22000,5000,27000,synthetic
+ABT-SYN-00229,2026-11-02 10:56:39,CUS-SYN-0480,online,QRIS,Dibayar,Selesai,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00230,2026-11-05 11:26:31,CUS-SYN-0264,online,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,14000,10000,24000,synthetic
+ABT-SYN-00231,2026-11-30 15:40:20,CUS-SYN-0013,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,32000,0,32000,synthetic
+ABT-SYN-00232,2026-11-14 22:13:07,CUS-SYN-0328,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,50000,0,50000,synthetic
+ABT-SYN-00233,2026-11-05 11:33:35,CUS-SYN-0464,online,QRIS,Dibayar,Dibayar,Diambil di outlet,1,8000,0,8000,synthetic
+ABT-SYN-00234,2026-11-03 23:37:36,CUS-SYN-0202,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00235,2026-11-29 00:16:17,CUS-SYN-0472,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,37000,0,37000,synthetic
+ABT-SYN-00236,2026-11-10 07:58:51,CUS-SYN-0444,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,46000,12000,58000,synthetic
+ABT-SYN-00237,2026-11-11 18:09:26,CUS-SYN-0439,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00238,2026-11-03 04:14:35,CUS-SYN-0145,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,3,44000,0,44000,synthetic
+ABT-SYN-00239,2026-11-22 10:12:49,CUS-SYN-0359,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00240,2026-11-06 10:06:47,CUS-SYN-0424,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00241,2026-11-23 21:12:19,CUS-SYN-0113,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,32000,0,32000,synthetic
+ABT-SYN-00242,2026-11-23 04:32:41,CUS-SYN-0288,online,QRIS,Dibayar,Selesai,Kurir,1,14000,5000,19000,synthetic
+ABT-SYN-00243,2026-11-03 08:37:35,CUS-SYN-0171,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,16000,5000,21000,synthetic
+ABT-SYN-00244,2026-11-15 17:34:42,CUS-SYN-0256,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,4,59000,4000,63000,synthetic
+ABT-SYN-00245,2026-11-02 03:31:07,CUS-SYN-0194,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,23000,10000,33000,synthetic
+ABT-SYN-00246,2026-11-02 07:01:30,CUS-SYN-0431,online,QRIS,Dibayar,Selesai,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00247,2026-11-14 00:52:49,CUS-SYN-0084,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,40000,0,40000,synthetic
+ABT-SYN-00248,2026-11-18 21:31:41,CUS-SYN-0231,online,QRIS,Dibayar,Diproses,Kurir,3,55000,0,55000,synthetic
+ABT-SYN-00249,2026-11-24 05:31:24,CUS-SYN-0094,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,20000,5000,25000,synthetic
+ABT-SYN-00250,2026-11-16 21:38:45,CUS-SYN-0338,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,10000,5000,15000,synthetic
+ABT-SYN-00251,2026-11-25 11:11:55,CUS-SYN-0496,online,QRIS,Dibayar,Selesai,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00252,2026-11-16 23:04:55,CUS-SYN-0068,online,QRIS,Dibayar,Diproses,Kurir,3,50000,5000,55000,synthetic
+ABT-SYN-00253,2026-11-14 22:42:33,CUS-SYN-0370,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,18000,9000,27000,synthetic
+ABT-SYN-00254,2026-11-14 16:58:15,CUS-SYN-0298,online,QRIS,Dibayar,Diproses,Kurir,2,38000,5000,43000,synthetic
+ABT-SYN-00255,2026-11-14 12:00:22,CUS-SYN-0015,online,QRIS,Dibayar,Selesai,Kurir,1,18000,17000,35000,synthetic
+ABT-SYN-00256,2026-11-03 02:12:42,CUS-SYN-0233,online,QRIS,Dibayar,Selesai,Kurir,1,4000,4000,8000,synthetic
+ABT-SYN-00257,2026-11-15 23:26:59,CUS-SYN-0136,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-00258,2026-11-18 17:17:00,CUS-SYN-0033,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,58000,0,58000,synthetic
+ABT-SYN-00259,2026-11-07 07:16:20,CUS-SYN-0374,online,QRIS,Dibayar,Diproses,Kurir,1,19000,12000,31000,synthetic
+ABT-SYN-00260,2026-11-08 00:41:47,CUS-SYN-0019,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00261,2026-11-11 03:38:05,CUS-SYN-0265,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,23000,10000,33000,synthetic
+ABT-SYN-00262,2026-11-27 10:45:06,CUS-SYN-0491,online,QRIS,Dibayar,Selesai,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00263,2026-11-14 07:17:47,CUS-SYN-0466,online,Tunai,Dibayar,Selesai,Kurir,1,10000,5000,15000,synthetic
+ABT-SYN-00264,2026-11-16 15:20:21,CUS-SYN-0267,offline,QRIS,Dibayar,Diproses,Diambil di outlet,4,73000,0,73000,synthetic
+ABT-SYN-00265,2026-11-04 23:24:11,CUS-SYN-0338,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,60000,4000,64000,synthetic
+ABT-SYN-00266,2026-11-23 03:37:09,CUS-SYN-0161,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00267,2026-11-23 08:16:54,CUS-SYN-0210,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,16000,8000,24000,synthetic
+ABT-SYN-00268,2026-11-21 16:45:54,CUS-SYN-0079,online,QRIS,Dibayar,Selesai,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00269,2026-11-11 09:17:34,CUS-SYN-0161,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00270,2026-11-21 10:47:47,CUS-SYN-0356,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,18000,0,18000,synthetic
+ABT-SYN-00271,2026-11-16 01:41:39,CUS-SYN-0031,online,QRIS,Dibayar,Selesai,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00272,2026-11-25 17:02:04,CUS-SYN-0328,online,Tunai,Dibayar,Selesai,Diambil di outlet,1,16000,4000,20000,synthetic
+ABT-SYN-00273,2026-11-17 03:37:53,CUS-SYN-0056,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,3,60000,0,60000,synthetic
+ABT-SYN-00274,2026-11-18 13:39:58,CUS-SYN-0164,online,QRIS,Dibayar,Selesai,Kurir,1,19000,4000,23000,synthetic
+ABT-SYN-00275,2026-11-20 06:52:10,CUS-SYN-0189,offline,QRIS,Dibayar,Diproses,Diambil di outlet,3,53000,9000,62000,synthetic
+ABT-SYN-00276,2026-11-12 21:03:21,CUS-SYN-0375,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00277,2026-11-19 07:24:52,CUS-SYN-0308,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,14000,8000,22000,synthetic
+ABT-SYN-00278,2026-11-20 14:25:45,CUS-SYN-0091,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,36000,4000,40000,synthetic
+ABT-SYN-00279,2026-11-24 04:36:49,CUS-SYN-0134,online,QRIS,Dibayar,Selesai,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-00280,2026-11-24 23:15:22,CUS-SYN-0460,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,4,63000,0,63000,synthetic
+ABT-SYN-00281,2026-11-03 00:18:58,CUS-SYN-0480,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,33000,5000,38000,synthetic
+ABT-SYN-00282,2026-11-01 13:18:08,CUS-SYN-0226,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00283,2026-11-24 17:07:45,CUS-SYN-0228,online,QRIS,Dibayar,Selesai,Kurir,3,43000,5000,48000,synthetic
+ABT-SYN-00284,2026-11-03 12:22:55,CUS-SYN-0389,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,1,4000,5000,9000,synthetic
+ABT-SYN-00285,2026-11-05 18:34:44,CUS-SYN-0430,online,QRIS,Dibayar,Diproses,Kurir,1,8000,0,8000,synthetic
+ABT-SYN-00286,2026-11-24 11:22:32,CUS-SYN-0459,online,Tunai,Dibayar,Selesai,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00287,2026-11-17 08:18:42,CUS-SYN-0039,online,Tunai,Dibayar,Selesai,Kurir,2,23000,0,23000,synthetic
+ABT-SYN-00288,2026-11-19 19:50:58,CUS-SYN-0469,online,QRIS,Dibayar,Diproses,Diambil di outlet,2,23000,0,23000,synthetic
+ABT-SYN-00289,2026-11-08 15:16:02,CUS-SYN-0277,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,46000,12000,58000,synthetic
+ABT-SYN-00290,2026-11-25 08:37:11,CUS-SYN-0459,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00291,2026-11-06 13:10:13,CUS-SYN-0351,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00292,2026-11-26 00:53:18,CUS-SYN-0138,offline,Tunai,Dibayar,Diproses,Diambil di outlet,2,41000,0,41000,synthetic
+ABT-SYN-00293,2026-11-08 10:14:46,CUS-SYN-0057,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,8000,16000,24000,synthetic
+ABT-SYN-00294,2026-11-24 14:11:27,CUS-SYN-0150,online,QRIS,Dibayar,Selesai,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00295,2026-11-29 08:31:21,CUS-SYN-0245,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00296,2026-11-01 20:11:53,CUS-SYN-0239,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00297,2026-11-18 04:05:45,CUS-SYN-0353,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,18000,0,18000,synthetic
+ABT-SYN-00298,2026-11-04 10:28:38,CUS-SYN-0048,online,QRIS,Dibayar,Diproses,Kurir,1,8000,4000,12000,synthetic
+ABT-SYN-00299,2026-11-08 10:13:11,CUS-SYN-0244,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00300,2026-11-27 01:28:51,CUS-SYN-0500,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,2,38000,9000,47000,synthetic
+ABT-SYN-00301,2026-11-15 17:15:13,CUS-SYN-0032,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,14000,4000,18000,synthetic
+ABT-SYN-00302,2026-11-07 07:37:24,CUS-SYN-0424,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00303,2026-11-06 22:27:15,CUS-SYN-0176,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,42000,4000,46000,synthetic
+ABT-SYN-00304,2026-11-27 09:56:14,CUS-SYN-0387,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,8000,0,8000,synthetic
+ABT-SYN-00305,2026-11-18 00:54:42,CUS-SYN-0339,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,21000,4000,25000,synthetic
+ABT-SYN-00306,2026-11-13 03:28:06,CUS-SYN-0068,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00307,2026-11-20 19:35:14,CUS-SYN-0458,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,4,78000,0,78000,synthetic
+ABT-SYN-00308,2026-11-27 07:31:08,CUS-SYN-0070,offline,Tunai,Dibayar,Selesai,Diambil di outlet,4,71000,17000,88000,synthetic
+ABT-SYN-00309,2026-11-13 13:29:13,CUS-SYN-0258,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00310,2026-11-14 05:34:54,CUS-SYN-0311,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,26000,0,26000,synthetic
+ABT-SYN-00311,2026-11-21 09:02:13,CUS-SYN-0044,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00312,2026-11-05 20:49:22,CUS-SYN-0281,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,19000,9000,28000,synthetic
+ABT-SYN-00313,2026-11-22 00:24:20,CUS-SYN-0379,online,QRIS,Dibayar,Dibayar,Kurir,2,20000,17000,37000,synthetic
+ABT-SYN-00314,2026-11-03 17:46:49,CUS-SYN-0396,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,60000,0,60000,synthetic
+ABT-SYN-00315,2026-11-16 05:49:21,CUS-SYN-0224,online,QRIS,Dibayar,Selesai,Kurir,2,24000,4000,28000,synthetic
+ABT-SYN-00316,2026-11-17 12:55:23,CUS-SYN-0350,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,14000,4000,18000,synthetic
+ABT-SYN-00317,2026-11-12 07:01:05,CUS-SYN-0065,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,33000,4000,37000,synthetic
+ABT-SYN-00318,2026-11-14 01:33:04,CUS-SYN-0405,offline,QRIS,Gagal,Dibatalkan,Diambil di outlet,2,26000,0,26000,synthetic
+ABT-SYN-00319,2026-11-03 11:41:27,CUS-SYN-0272,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,15000,0,15000,synthetic
+ABT-SYN-00320,2026-11-21 10:07:53,CUS-SYN-0055,online,QRIS,Dibayar,Dibayar,Kurir,1,23000,5000,28000,synthetic
+ABT-SYN-00321,2026-11-22 09:41:50,CUS-SYN-0297,online,QRIS,Dibayar,Selesai,Kurir,1,8000,0,8000,synthetic
+ABT-SYN-00322,2026-11-30 03:14:11,CUS-SYN-0499,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,42000,0,42000,synthetic
+ABT-SYN-00323,2026-11-17 04:58:29,CUS-SYN-0463,offline,QRIS,Dibayar,Selesai,Diambil di outlet,4,66000,0,66000,synthetic
+ABT-SYN-00324,2026-11-18 01:48:59,CUS-SYN-0419,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,30000,0,30000,synthetic
+ABT-SYN-00325,2026-11-22 21:00:09,CUS-SYN-0373,online,QRIS,Dibayar,Selesai,Kurir,4,59000,0,59000,synthetic
+ABT-SYN-00326,2026-11-08 04:31:30,CUS-SYN-0403,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,24000,0,24000,synthetic
+ABT-SYN-00327,2026-11-30 11:38:16,CUS-SYN-0111,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00328,2026-11-16 15:56:41,CUS-SYN-0308,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,42000,5000,47000,synthetic
+ABT-SYN-00329,2026-11-22 20:56:08,CUS-SYN-0226,offline,Tunai,Dibayar,Selesai,Diambil di outlet,3,64000,4000,68000,synthetic
+ABT-SYN-00330,2026-11-15 08:01:39,CUS-SYN-0295,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,38000,0,38000,synthetic
+ABT-SYN-00331,2026-11-14 08:11:59,CUS-SYN-0026,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,44000,0,44000,synthetic
+ABT-SYN-00332,2026-11-27 02:54:27,CUS-SYN-0042,online,QRIS,Dibayar,Diproses,Kurir,2,28000,0,28000,synthetic
+ABT-SYN-00333,2026-11-11 06:14:27,CUS-SYN-0065,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,32000,0,32000,synthetic
+ABT-SYN-00334,2026-11-28 16:06:44,CUS-SYN-0286,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-00335,2026-11-12 07:48:00,CUS-SYN-0477,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00336,2026-11-18 20:58:14,CUS-SYN-0024,online,QRIS,Dibayar,Selesai,Kurir,2,42000,0,42000,synthetic
+ABT-SYN-00337,2026-11-27 09:28:11,CUS-SYN-0368,offline,Tunai,Gagal,Dibatalkan,Diambil di outlet,4,44000,0,44000,synthetic
+ABT-SYN-00338,2026-11-06 07:02:24,CUS-SYN-0320,online,QRIS,Dibayar,Selesai,Kurir,4,68000,0,68000,synthetic
+ABT-SYN-00339,2026-11-22 22:01:23,CUS-SYN-0488,online,QRIS,Dibayar,Diproses,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-00340,2026-11-04 17:01:16,CUS-SYN-0359,online,QRIS,Dibayar,Diproses,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00341,2026-11-12 09:31:03,CUS-SYN-0172,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00342,2026-11-13 22:47:30,CUS-SYN-0396,online,QRIS,Dibayar,Selesai,Kurir,3,49000,10000,59000,synthetic
+ABT-SYN-00343,2026-11-09 15:50:20,CUS-SYN-0467,online,QRIS,Gagal,Dibatalkan,Kurir,1,8000,0,8000,synthetic
+ABT-SYN-00344,2026-11-21 15:19:28,CUS-SYN-0163,online,QRIS,Dibayar,Selesai,Kurir,2,35000,0,35000,synthetic
+ABT-SYN-00345,2026-11-16 08:08:29,CUS-SYN-0090,online,QRIS,Dibayar,Selesai,Kurir,2,33000,0,33000,synthetic
+ABT-SYN-00346,2026-11-10 13:10:20,CUS-SYN-0196,online,QRIS,Dibayar,Selesai,Kurir,2,33000,0,33000,synthetic
+ABT-SYN-00347,2026-11-05 05:33:07,CUS-SYN-0164,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00348,2026-11-22 09:42:22,CUS-SYN-0343,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,28000,5000,33000,synthetic
+ABT-SYN-00349,2026-11-03 13:47:19,CUS-SYN-0142,online,QRIS,Dibayar,Selesai,Kurir,1,16000,5000,21000,synthetic
+ABT-SYN-00350,2026-11-01 21:14:45,CUS-SYN-0235,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,14000,4000,18000,synthetic
+ABT-SYN-00351,2026-11-05 13:00:02,CUS-SYN-0186,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,2,38000,0,38000,synthetic
+ABT-SYN-00352,2026-11-25 10:57:46,CUS-SYN-0210,offline,Tunai,Dibayar,Selesai,Diambil di outlet,4,52000,4000,56000,synthetic
+ABT-SYN-00353,2026-11-22 09:28:12,CUS-SYN-0262,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,23000,5000,28000,synthetic
+ABT-SYN-00354,2026-11-08 08:15:11,CUS-SYN-0266,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00355,2026-11-25 09:09:17,CUS-SYN-0433,online,QRIS,Dibayar,Selesai,Kurir,3,51000,9000,60000,synthetic
+ABT-SYN-00356,2026-11-08 18:01:41,CUS-SYN-0269,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00357,2026-11-19 06:40:44,CUS-SYN-0249,online,QRIS,Dibayar,Diproses,Kurir,1,23000,5000,28000,synthetic
+ABT-SYN-00358,2026-11-07 16:40:36,CUS-SYN-0441,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,6,96000,0,96000,synthetic
+ABT-SYN-00359,2026-11-03 03:19:35,CUS-SYN-0198,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00360,2026-11-03 11:14:28,CUS-SYN-0072,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00361,2026-11-21 15:47:41,CUS-SYN-0247,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,15000,0,15000,synthetic
+ABT-SYN-00362,2026-11-05 08:50:59,CUS-SYN-0234,offline,Tunai,Gagal,Dibatalkan,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00363,2026-11-08 13:19:12,CUS-SYN-0008,online,QRIS,Dibayar,Selesai,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-00364,2026-11-18 02:42:51,CUS-SYN-0093,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,10000,4000,14000,synthetic
+ABT-SYN-00365,2026-11-20 12:29:57,CUS-SYN-0126,online,QRIS,Dibayar,Diproses,Kurir,2,20000,9000,29000,synthetic
+ABT-SYN-00366,2026-11-20 11:52:54,CUS-SYN-0453,online,QRIS,Dibayar,Diproses,Kurir,2,42000,0,42000,synthetic
+ABT-SYN-00367,2026-11-02 15:29:35,CUS-SYN-0411,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-00368,2026-11-11 07:04:17,CUS-SYN-0184,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,8000,0,8000,synthetic
+ABT-SYN-00369,2026-11-10 13:38:38,CUS-SYN-0477,online,QRIS,Dibayar,Diproses,Kurir,2,38000,0,38000,synthetic
+ABT-SYN-00370,2026-11-23 03:12:18,CUS-SYN-0348,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00371,2026-11-14 07:12:05,CUS-SYN-0325,online,QRIS,Dibayar,Diproses,Kurir,3,56000,5000,61000,synthetic
+ABT-SYN-00372,2026-11-21 04:54:23,CUS-SYN-0090,online,QRIS,Dibayar,Diproses,Kurir,1,14000,12000,26000,synthetic
+ABT-SYN-00373,2026-11-14 08:59:34,CUS-SYN-0148,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,16000,8000,24000,synthetic
+ABT-SYN-00374,2026-11-19 14:52:13,CUS-SYN-0414,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00375,2026-11-22 02:03:57,CUS-SYN-0476,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,14000,12000,26000,synthetic
+ABT-SYN-00376,2026-11-20 05:01:10,CUS-SYN-0366,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,28000,5000,33000,synthetic
+ABT-SYN-00377,2026-11-20 02:43:39,CUS-SYN-0196,online,QRIS,Dibayar,Diproses,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00378,2026-11-30 10:50:57,CUS-SYN-0125,online,QRIS,Dibayar,Dibayar,Kurir,2,33000,0,33000,synthetic
+ABT-SYN-00379,2026-11-16 22:08:40,CUS-SYN-0431,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,28000,12000,40000,synthetic
+ABT-SYN-00380,2026-11-08 21:05:40,CUS-SYN-0148,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,26000,0,26000,synthetic
+ABT-SYN-00381,2026-11-15 20:08:45,CUS-SYN-0460,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,1,19000,5000,24000,synthetic
+ABT-SYN-00382,2026-11-27 23:35:40,CUS-SYN-0140,online,QRIS,Dibayar,Diproses,Kurir,1,16000,5000,21000,synthetic
+ABT-SYN-00383,2026-11-28 09:22:16,CUS-SYN-0376,online,QRIS,Dibayar,Selesai,Kurir,1,14000,5000,19000,synthetic
+ABT-SYN-00384,2026-11-03 20:23:54,CUS-SYN-0340,online,Tunai,Dibayar,Dibayar,Kurir,1,23000,9000,32000,synthetic
+ABT-SYN-00385,2026-11-29 19:13:54,CUS-SYN-0279,online,Tunai,Dibayar,Selesai,Diambil di outlet,1,23000,4000,27000,synthetic
+ABT-SYN-00386,2026-11-19 20:38:44,CUS-SYN-0328,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,25000,4000,29000,synthetic
+ABT-SYN-00387,2026-11-09 16:18:33,CUS-SYN-0075,online,QRIS,Dibayar,Dibayar,Kurir,1,10000,17000,27000,synthetic
+ABT-SYN-00388,2026-11-16 11:02:04,CUS-SYN-0409,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,36000,5000,41000,synthetic
+ABT-SYN-00389,2026-11-27 06:01:20,CUS-SYN-0022,online,QRIS,Dibayar,Dibayar,Diambil di outlet,1,18000,17000,35000,synthetic
+ABT-SYN-00390,2026-11-30 19:10:47,CUS-SYN-0109,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,2,28000,0,28000,synthetic
+ABT-SYN-00391,2026-11-07 12:17:46,CUS-SYN-0223,online,QRIS,Dibayar,Selesai,Kurir,4,64000,0,64000,synthetic
+ABT-SYN-00392,2026-11-27 07:47:09,CUS-SYN-0400,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,23000,5000,28000,synthetic
+ABT-SYN-00393,2026-11-25 11:50:17,CUS-SYN-0101,online,QRIS,Dibayar,Selesai,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00394,2026-11-02 05:08:26,CUS-SYN-0421,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00395,2026-11-17 05:49:41,CUS-SYN-0366,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00396,2026-11-21 21:22:26,CUS-SYN-0328,online,QRIS,Gagal,Dibatalkan,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00397,2026-11-23 16:20:53,CUS-SYN-0271,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00398,2026-11-02 11:33:10,CUS-SYN-0143,online,QRIS,Dibayar,Diproses,Diambil di outlet,2,33000,0,33000,synthetic
+ABT-SYN-00399,2026-11-10 05:30:44,CUS-SYN-0113,online,QRIS,Dibayar,Diproses,Kurir,2,37000,4000,41000,synthetic
+ABT-SYN-00400,2026-11-17 12:46:17,CUS-SYN-0220,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,40000,16000,56000,synthetic
+ABT-SYN-00401,2026-11-23 16:41:07,CUS-SYN-0082,online,QRIS,Dibayar,Diproses,Kurir,2,33000,0,33000,synthetic
+ABT-SYN-00402,2026-11-20 09:08:08,CUS-SYN-0091,online,QRIS,Dibayar,Diproses,Kurir,1,21000,0,21000,synthetic
+ABT-SYN-00403,2026-11-25 02:51:55,CUS-SYN-0451,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,36000,17000,53000,synthetic
+ABT-SYN-00404,2026-11-28 01:33:53,CUS-SYN-0230,online,QRIS,Dibayar,Selesai,Kurir,3,53000,4000,57000,synthetic
+ABT-SYN-00405,2026-11-20 16:02:57,CUS-SYN-0208,online,Tunai,Dibayar,Diproses,Diambil di outlet,3,41000,5000,46000,synthetic
+ABT-SYN-00406,2026-11-29 00:33:47,CUS-SYN-0248,offline,QRIS,Dibayar,Selesai,Diambil di outlet,4,66000,5000,71000,synthetic
+ABT-SYN-00407,2026-11-23 22:55:59,CUS-SYN-0145,online,QRIS,Gagal,Dibatalkan,Kurir,1,21000,0,21000,synthetic
+ABT-SYN-00408,2026-11-02 02:54:00,CUS-SYN-0247,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00409,2026-11-24 19:36:53,CUS-SYN-0206,online,QRIS,Dibayar,Selesai,Kurir,2,34000,5000,39000,synthetic
+ABT-SYN-00410,2026-11-23 00:39:27,CUS-SYN-0043,online,QRIS,Dibayar,Selesai,Kurir,2,39000,0,39000,synthetic
+ABT-SYN-00411,2026-11-19 10:16:52,CUS-SYN-0327,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,15000,0,15000,synthetic
+ABT-SYN-00412,2026-11-13 14:27:38,CUS-SYN-0495,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00413,2026-11-15 10:38:34,CUS-SYN-0342,online,QRIS,Dibayar,Selesai,Diambil di outlet,4,73000,0,73000,synthetic
+ABT-SYN-00414,2026-11-27 05:25:51,CUS-SYN-0407,online,QRIS,Dibayar,Selesai,Kurir,2,42000,0,42000,synthetic
+ABT-SYN-00415,2026-11-22 03:39:05,CUS-SYN-0183,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,1,19000,5000,24000,synthetic
+ABT-SYN-00416,2026-11-23 08:33:43,CUS-SYN-0491,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,31000,0,31000,synthetic
+ABT-SYN-00417,2026-11-13 07:20:37,CUS-SYN-0106,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,36000,10000,46000,synthetic
+ABT-SYN-00418,2026-11-29 00:56:02,CUS-SYN-0429,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00419,2026-11-17 16:02:10,CUS-SYN-0144,online,QRIS,Dibayar,Diproses,Kurir,4,57000,0,57000,synthetic
+ABT-SYN-00420,2026-11-06 16:05:40,CUS-SYN-0133,online,QRIS,Dibayar,Selesai,Kurir,1,8000,0,8000,synthetic
+ABT-SYN-00421,2026-11-30 06:36:53,CUS-SYN-0111,online,QRIS,Dibayar,Diproses,Kurir,5,98000,0,98000,synthetic
+ABT-SYN-00422,2026-11-21 11:29:33,CUS-SYN-0063,online,QRIS,Dibayar,Selesai,Kurir,2,36000,0,36000,synthetic
+ABT-SYN-00423,2026-11-06 05:27:05,CUS-SYN-0042,online,QRIS,Dibayar,Selesai,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-00424,2026-11-26 15:44:01,CUS-SYN-0141,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,8000,0,8000,synthetic
+ABT-SYN-00425,2026-11-11 11:46:01,CUS-SYN-0381,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00426,2026-11-22 21:49:34,CUS-SYN-0123,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,14000,12000,26000,synthetic
+ABT-SYN-00427,2026-11-30 07:01:09,CUS-SYN-0223,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,23000,5000,28000,synthetic
+ABT-SYN-00428,2026-11-09 03:34:49,CUS-SYN-0306,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00429,2026-11-06 21:43:58,CUS-SYN-0272,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,18000,0,18000,synthetic
+ABT-SYN-00430,2026-11-13 06:48:38,CUS-SYN-0459,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00431,2026-11-01 22:31:16,CUS-SYN-0113,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,2,36000,0,36000,synthetic
+ABT-SYN-00432,2026-11-28 12:31:34,CUS-SYN-0099,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,3,42000,0,42000,synthetic
+ABT-SYN-00433,2026-11-28 09:35:22,CUS-SYN-0467,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00434,2026-11-17 13:43:48,CUS-SYN-0355,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00435,2026-11-23 14:44:51,CUS-SYN-0138,offline,QRIS,Gagal,Dibatalkan,Diambil di outlet,3,28000,4000,32000,synthetic
+ABT-SYN-00436,2026-11-25 10:27:47,CUS-SYN-0009,online,QRIS,Dibayar,Diproses,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-00437,2026-11-06 01:31:45,CUS-SYN-0105,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00438,2026-11-07 11:32:54,CUS-SYN-0341,online,QRIS,Dibayar,Diproses,Kurir,1,14000,5000,19000,synthetic
+ABT-SYN-00439,2026-11-15 08:34:12,CUS-SYN-0333,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,32000,5000,37000,synthetic
+ABT-SYN-00440,2026-11-02 14:41:43,CUS-SYN-0342,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,1,19000,9000,28000,synthetic
+ABT-SYN-00441,2026-11-21 18:23:34,CUS-SYN-0215,online,QRIS,Dibayar,Diproses,Diambil di outlet,3,62000,0,62000,synthetic
+ABT-SYN-00442,2026-11-05 05:36:41,CUS-SYN-0475,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,37000,0,37000,synthetic
+ABT-SYN-00443,2026-11-13 03:41:10,CUS-SYN-0119,online,QRIS,Dibayar,Selesai,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00444,2026-11-18 08:17:49,CUS-SYN-0341,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,8000,0,8000,synthetic
+ABT-SYN-00445,2026-11-04 14:28:18,CUS-SYN-0348,online,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,18000,0,18000,synthetic
+ABT-SYN-00446,2026-11-30 11:57:48,CUS-SYN-0254,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,4000,12000,16000,synthetic
+ABT-SYN-00447,2026-11-16 12:22:37,CUS-SYN-0061,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00448,2026-11-04 22:15:04,CUS-SYN-0334,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00449,2026-11-26 10:26:17,CUS-SYN-0109,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,39000,4000,43000,synthetic
+ABT-SYN-00450,2026-11-16 22:56:21,CUS-SYN-0094,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,16000,5000,21000,synthetic
+ABT-SYN-00451,2026-11-20 18:41:55,CUS-SYN-0346,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,2,42000,0,42000,synthetic
+ABT-SYN-00452,2026-11-03 18:37:55,CUS-SYN-0181,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-00453,2026-11-02 00:04:18,CUS-SYN-0160,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,44000,17000,61000,synthetic
+ABT-SYN-00454,2026-11-20 13:40:01,CUS-SYN-0156,online,QRIS,Dibayar,Diproses,Kurir,3,39000,0,39000,synthetic
+ABT-SYN-00455,2026-11-29 16:21:56,CUS-SYN-0236,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,5000,24000,synthetic
+ABT-SYN-00456,2026-11-26 04:30:21,CUS-SYN-0351,online,QRIS,Dibayar,Selesai,Kurir,1,21000,0,21000,synthetic
+ABT-SYN-00457,2026-11-15 20:33:40,CUS-SYN-0301,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,33000,0,33000,synthetic
+ABT-SYN-00458,2026-11-04 15:50:29,CUS-SYN-0004,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,10000,20000,synthetic
+ABT-SYN-00459,2026-11-07 20:33:21,CUS-SYN-0076,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,1,4000,9000,13000,synthetic
+ABT-SYN-00460,2026-11-15 19:39:57,CUS-SYN-0280,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00461,2026-11-28 03:02:03,CUS-SYN-0152,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00462,2026-11-08 03:43:07,CUS-SYN-0227,online,Tunai,Dibayar,Diproses,Diambil di outlet,1,16000,4000,20000,synthetic
+ABT-SYN-00463,2026-11-12 00:22:21,CUS-SYN-0026,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,5,83000,5000,88000,synthetic
+ABT-SYN-00464,2026-11-27 22:53:59,CUS-SYN-0322,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,36000,0,36000,synthetic
+ABT-SYN-00465,2026-11-26 17:03:39,CUS-SYN-0083,online,QRIS,Dibayar,Selesai,Kurir,3,39000,5000,44000,synthetic
+ABT-SYN-00466,2026-11-13 09:48:05,CUS-SYN-0254,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00467,2026-11-24 09:59:08,CUS-SYN-0459,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00468,2026-11-08 07:34:53,CUS-SYN-0020,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,4,26000,5000,31000,synthetic
+ABT-SYN-00469,2026-11-30 08:28:55,CUS-SYN-0237,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,63000,9000,72000,synthetic
+ABT-SYN-00470,2026-11-19 10:59:14,CUS-SYN-0325,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,16000,5000,21000,synthetic
+ABT-SYN-00471,2026-11-23 07:28:49,CUS-SYN-0088,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,34000,5000,39000,synthetic
+ABT-SYN-00472,2026-11-22 21:15:56,CUS-SYN-0266,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,36000,9000,45000,synthetic
+ABT-SYN-00473,2026-11-07 13:31:17,CUS-SYN-0272,online,QRIS,Dibayar,Diproses,Diambil di outlet,2,38000,0,38000,synthetic
+ABT-SYN-00474,2026-11-23 07:56:57,CUS-SYN-0037,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00475,2026-11-11 07:30:41,CUS-SYN-0147,online,QRIS,Dibayar,Diproses,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00476,2026-11-11 22:13:10,CUS-SYN-0097,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,41000,5000,46000,synthetic
+ABT-SYN-00477,2026-11-30 01:52:09,CUS-SYN-0147,online,QRIS,Dibayar,Selesai,Kurir,2,38000,0,38000,synthetic
+ABT-SYN-00478,2026-11-20 17:10:23,CUS-SYN-0032,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00479,2026-11-30 13:58:33,CUS-SYN-0326,online,QRIS,Dibayar,Dibayar,Kurir,2,8000,0,8000,synthetic
+ABT-SYN-00480,2026-11-15 09:04:06,CUS-SYN-0479,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,16000,5000,21000,synthetic
+ABT-SYN-00481,2026-11-18 02:47:16,CUS-SYN-0366,offline,QRIS,Gagal,Dibatalkan,Diambil di outlet,1,23000,4000,27000,synthetic
+ABT-SYN-00482,2026-11-26 15:36:23,CUS-SYN-0154,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,4,62000,0,62000,synthetic
+ABT-SYN-00483,2026-11-25 23:21:37,CUS-SYN-0047,online,QRIS,Dibayar,Dibayar,Kurir,2,31000,0,31000,synthetic
+ABT-SYN-00484,2026-11-30 17:20:59,CUS-SYN-0126,online,QRIS,Dibayar,Dibayar,Kurir,4,76000,0,76000,synthetic
+ABT-SYN-00485,2026-11-17 03:02:26,CUS-SYN-0074,online,QRIS,Dibayar,Selesai,Kurir,2,44000,5000,49000,synthetic
+ABT-SYN-00486,2026-11-09 08:24:57,CUS-SYN-0415,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,21000,5000,26000,synthetic
+ABT-SYN-00487,2026-11-05 04:03:36,CUS-SYN-0334,online,QRIS,Dibayar,Selesai,Kurir,2,24000,4000,28000,synthetic
+ABT-SYN-00488,2026-11-02 08:03:02,CUS-SYN-0039,online,QRIS,Gagal,Dibatalkan,Kurir,2,32000,0,32000,synthetic
+ABT-SYN-00489,2026-11-18 23:25:12,CUS-SYN-0073,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,53000,0,53000,synthetic
+ABT-SYN-00490,2026-11-25 05:05:57,CUS-SYN-0349,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,8000,31000,synthetic
+ABT-SYN-00491,2026-11-25 17:50:00,CUS-SYN-0490,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,37000,0,37000,synthetic
+ABT-SYN-00492,2026-11-04 23:37:35,CUS-SYN-0277,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,37000,4000,41000,synthetic
+ABT-SYN-00493,2026-11-11 06:11:10,CUS-SYN-0016,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,16000,16000,32000,synthetic
+ABT-SYN-00494,2026-11-10 03:32:14,CUS-SYN-0409,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,46000,0,46000,synthetic
+ABT-SYN-00495,2026-11-02 18:33:55,CUS-SYN-0472,online,QRIS,Dibayar,Selesai,Kurir,3,33000,5000,38000,synthetic
+ABT-SYN-00496,2026-11-27 18:30:32,CUS-SYN-0088,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00497,2026-11-02 15:14:24,CUS-SYN-0054,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-00498,2026-11-19 05:13:19,CUS-SYN-0473,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00499,2026-11-13 01:25:54,CUS-SYN-0176,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00500,2026-11-28 09:50:51,CUS-SYN-0332,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00501,2026-11-20 03:08:17,CUS-SYN-0254,online,QRIS,Dibayar,Diproses,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00502,2026-11-21 00:48:02,CUS-SYN-0269,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,1,23000,4000,27000,synthetic
+ABT-SYN-00503,2026-11-09 20:11:09,CUS-SYN-0125,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,46000,4000,50000,synthetic
+ABT-SYN-00504,2026-11-15 10:18:40,CUS-SYN-0421,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,15000,9000,24000,synthetic
+ABT-SYN-00505,2026-11-02 14:59:14,CUS-SYN-0276,online,Tunai,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00506,2026-11-08 04:00:09,CUS-SYN-0332,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00507,2026-11-09 07:48:00,CUS-SYN-0088,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00508,2026-11-21 14:23:03,CUS-SYN-0251,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,20000,0,20000,synthetic
+ABT-SYN-00509,2026-11-29 11:39:44,CUS-SYN-0359,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,18000,4000,22000,synthetic
+ABT-SYN-00510,2026-11-18 08:19:45,CUS-SYN-0005,online,QRIS,Dibayar,Selesai,Kurir,1,14000,16000,30000,synthetic
+ABT-SYN-00511,2026-11-14 01:55:17,CUS-SYN-0279,online,QRIS,Dibayar,Dibayar,Kurir,2,39000,0,39000,synthetic
+ABT-SYN-00512,2026-11-03 21:20:05,CUS-SYN-0418,online,QRIS,Dibayar,Selesai,Kurir,1,19000,5000,24000,synthetic
+ABT-SYN-00513,2026-11-03 19:28:15,CUS-SYN-0030,online,QRIS,Dibayar,Dibayar,Diambil di outlet,1,18000,5000,23000,synthetic
+ABT-SYN-00514,2026-11-06 18:06:25,CUS-SYN-0282,online,QRIS,Dibayar,Selesai,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00515,2026-11-09 16:01:04,CUS-SYN-0092,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,46000,5000,51000,synthetic
+ABT-SYN-00516,2026-11-24 11:31:27,CUS-SYN-0374,online,QRIS,Dibayar,Diproses,Kurir,3,41000,12000,53000,synthetic
+ABT-SYN-00517,2026-11-21 13:57:28,CUS-SYN-0181,online,QRIS,Dibayar,Selesai,Kurir,2,19000,4000,23000,synthetic
+ABT-SYN-00518,2026-11-25 22:14:33,CUS-SYN-0008,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,19000,5000,24000,synthetic
+ABT-SYN-00519,2026-11-01 14:09:26,CUS-SYN-0146,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00520,2026-11-04 01:09:47,CUS-SYN-0208,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,24000,0,24000,synthetic
+ABT-SYN-00521,2026-11-16 14:01:47,CUS-SYN-0414,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,38000,12000,50000,synthetic
+ABT-SYN-00522,2026-11-24 02:18:02,CUS-SYN-0326,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,43000,12000,55000,synthetic
+ABT-SYN-00523,2026-11-06 08:52:45,CUS-SYN-0191,offline,Tunai,Dibayar,Selesai,Diambil di outlet,4,84000,9000,93000,synthetic
+ABT-SYN-00524,2026-11-10 00:40:43,CUS-SYN-0380,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-00525,2026-11-08 16:34:40,CUS-SYN-0456,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,18000,5000,23000,synthetic
+ABT-SYN-00526,2026-11-06 01:25:44,CUS-SYN-0438,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,16000,16000,32000,synthetic
+ABT-SYN-00527,2026-11-05 06:09:38,CUS-SYN-0434,online,QRIS,Dibayar,Selesai,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00528,2026-11-06 10:26:50,CUS-SYN-0058,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,29000,4000,33000,synthetic
+ABT-SYN-00529,2026-11-11 09:45:57,CUS-SYN-0364,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,19000,4000,23000,synthetic
+ABT-SYN-00530,2026-11-19 05:00:15,CUS-SYN-0397,online,QRIS,Dibayar,Selesai,Kurir,2,39000,5000,44000,synthetic
+ABT-SYN-00531,2026-11-11 13:30:43,CUS-SYN-0263,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,47000,0,47000,synthetic
+ABT-SYN-00532,2026-11-03 15:22:46,CUS-SYN-0100,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,56000,17000,73000,synthetic
+ABT-SYN-00533,2026-11-29 17:30:15,CUS-SYN-0126,online,QRIS,Dibayar,Selesai,Kurir,1,18000,5000,23000,synthetic
+ABT-SYN-00534,2026-11-30 14:53:53,CUS-SYN-0337,online,QRIS,Dibayar,Diproses,Kurir,2,40000,0,40000,synthetic
+ABT-SYN-00535,2026-11-17 11:53:46,CUS-SYN-0304,online,QRIS,Dibayar,Diproses,Diambil di outlet,2,24000,0,24000,synthetic
+ABT-SYN-00536,2026-11-23 06:20:55,CUS-SYN-0422,online,Tunai,Dibayar,Selesai,Kurir,1,16000,4000,20000,synthetic
+ABT-SYN-00537,2026-11-29 17:09:29,CUS-SYN-0031,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00538,2026-11-24 00:09:56,CUS-SYN-0067,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,28000,12000,40000,synthetic
+ABT-SYN-00539,2026-11-08 13:25:50,CUS-SYN-0147,online,QRIS,Dibayar,Selesai,Kurir,2,32000,17000,49000,synthetic
+ABT-SYN-00540,2026-11-20 06:50:47,CUS-SYN-0124,online,QRIS,Dibayar,Diproses,Diambil di outlet,2,36000,4000,40000,synthetic
+ABT-SYN-00541,2026-11-24 22:52:45,CUS-SYN-0074,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,2,33000,0,33000,synthetic
+ABT-SYN-00542,2026-11-25 22:30:41,CUS-SYN-0023,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00543,2026-11-06 01:54:34,CUS-SYN-0156,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,31000,17000,48000,synthetic
+ABT-SYN-00544,2026-11-21 09:42:48,CUS-SYN-0378,online,QRIS,Dibayar,Selesai,Kurir,2,26000,0,26000,synthetic
+ABT-SYN-00545,2026-11-17 04:00:52,CUS-SYN-0476,online,QRIS,Gagal,Dibatalkan,Kurir,3,44000,5000,49000,synthetic
+ABT-SYN-00546,2026-11-16 09:00:09,CUS-SYN-0228,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,24000,5000,29000,synthetic
+ABT-SYN-00547,2026-11-06 10:34:53,CUS-SYN-0314,online,QRIS,Dibayar,Selesai,Diambil di outlet,5,74000,0,74000,synthetic
+ABT-SYN-00548,2026-11-18 03:35:57,CUS-SYN-0462,online,QRIS,Dibayar,Dibayar,Kurir,3,35000,0,35000,synthetic
+ABT-SYN-00549,2026-11-23 12:44:13,CUS-SYN-0390,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-00550,2026-11-05 20:17:09,CUS-SYN-0273,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,2,28000,8000,36000,synthetic
+ABT-SYN-00551,2026-11-09 17:07:04,CUS-SYN-0078,online,QRIS,Dibayar,Diproses,Kurir,2,38000,0,38000,synthetic
+ABT-SYN-00552,2026-11-13 21:39:50,CUS-SYN-0007,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-00553,2026-11-04 20:43:22,CUS-SYN-0287,online,QRIS,Dibayar,Diproses,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00554,2026-11-02 21:59:22,CUS-SYN-0309,online,Tunai,Dibayar,Selesai,Kurir,3,47000,4000,51000,synthetic
+ABT-SYN-00555,2026-11-27 10:24:57,CUS-SYN-0484,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,15000,9000,24000,synthetic
+ABT-SYN-00556,2026-11-15 08:06:46,CUS-SYN-0194,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,27000,0,27000,synthetic
+ABT-SYN-00557,2026-11-29 08:16:35,CUS-SYN-0268,online,QRIS,Dibayar,Diproses,Kurir,2,42000,0,42000,synthetic
+ABT-SYN-00558,2026-11-26 23:48:08,CUS-SYN-0092,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,18000,0,18000,synthetic
+ABT-SYN-00559,2026-11-23 00:31:38,CUS-SYN-0460,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00560,2026-11-16 11:31:12,CUS-SYN-0022,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,10000,4000,14000,synthetic
+ABT-SYN-00561,2026-11-29 23:36:34,CUS-SYN-0173,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,42000,4000,46000,synthetic
+ABT-SYN-00562,2026-11-30 01:18:10,CUS-SYN-0186,online,QRIS,Dibayar,Selesai,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00563,2026-11-22 06:23:06,CUS-SYN-0312,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,28000,0,28000,synthetic
+ABT-SYN-00564,2026-11-30 06:04:09,CUS-SYN-0230,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00565,2026-11-03 17:55:23,CUS-SYN-0145,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-00566,2026-11-11 15:17:40,CUS-SYN-0348,online,QRIS,Dibayar,Selesai,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00567,2026-11-05 23:36:13,CUS-SYN-0156,online,QRIS,Dibayar,Selesai,Kurir,1,8000,0,8000,synthetic
+ABT-SYN-00568,2026-11-25 17:47:07,CUS-SYN-0335,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00569,2026-11-08 22:46:07,CUS-SYN-0469,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,14000,17000,31000,synthetic
+ABT-SYN-00570,2026-11-25 17:44:40,CUS-SYN-0056,online,QRIS,Dibayar,Dibayar,Kurir,3,22000,0,22000,synthetic
+ABT-SYN-00571,2026-11-06 09:19:28,CUS-SYN-0015,online,QRIS,Dibayar,Dibayar,Kurir,2,41000,5000,46000,synthetic
+ABT-SYN-00572,2026-11-23 17:07:46,CUS-SYN-0195,online,QRIS,Dibayar,Selesai,Kurir,1,10000,17000,27000,synthetic
+ABT-SYN-00573,2026-11-04 18:06:46,CUS-SYN-0399,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00574,2026-11-11 09:26:08,CUS-SYN-0362,online,QRIS,Dibayar,Selesai,Kurir,2,8000,0,8000,synthetic
+ABT-SYN-00575,2026-11-05 12:13:25,CUS-SYN-0346,online,QRIS,Dibayar,Selesai,Kurir,2,30000,0,30000,synthetic
+ABT-SYN-00576,2026-11-19 08:18:56,CUS-SYN-0299,online,QRIS,Dibayar,Diproses,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00577,2026-11-26 07:26:12,CUS-SYN-0374,online,QRIS,Dibayar,Selesai,Kurir,2,25000,9000,34000,synthetic
+ABT-SYN-00578,2026-11-23 04:55:30,CUS-SYN-0345,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,14000,9000,23000,synthetic
+ABT-SYN-00579,2026-11-05 10:18:08,CUS-SYN-0320,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,14000,17000,31000,synthetic
+ABT-SYN-00580,2026-11-10 21:39:08,CUS-SYN-0352,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,10000,24000,synthetic
+ABT-SYN-00581,2026-11-06 22:48:21,CUS-SYN-0439,online,QRIS,Dibayar,Diproses,Kurir,2,40000,5000,45000,synthetic
+ABT-SYN-00582,2026-11-02 01:10:25,CUS-SYN-0279,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,1,23000,9000,32000,synthetic
+ABT-SYN-00583,2026-11-05 05:57:57,CUS-SYN-0106,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-00584,2026-11-04 22:29:20,CUS-SYN-0440,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,40000,0,40000,synthetic
+ABT-SYN-00585,2026-11-28 17:05:39,CUS-SYN-0206,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,42000,4000,46000,synthetic
+ABT-SYN-00586,2026-11-22 00:27:14,CUS-SYN-0456,offline,Tunai,Dibayar,Diproses,Diambil di outlet,2,32000,0,32000,synthetic
+ABT-SYN-00587,2026-11-28 14:48:46,CUS-SYN-0246,online,QRIS,Dibayar,Selesai,Kurir,1,16000,5000,21000,synthetic
+ABT-SYN-00588,2026-11-22 03:08:40,CUS-SYN-0134,online,QRIS,Dibayar,Selesai,Diambil di outlet,4,63000,0,63000,synthetic
+ABT-SYN-00589,2026-11-01 15:12:47,CUS-SYN-0023,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,4,26000,10000,36000,synthetic
+ABT-SYN-00590,2026-11-14 22:29:48,CUS-SYN-0011,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00591,2026-11-08 20:45:09,CUS-SYN-0237,online,QRIS,Dibayar,Selesai,Kurir,3,51000,4000,55000,synthetic
+ABT-SYN-00592,2026-11-23 19:33:44,CUS-SYN-0394,online,QRIS,Dibayar,Selesai,Kurir,3,64000,0,64000,synthetic
+ABT-SYN-00593,2026-11-11 22:21:36,CUS-SYN-0023,online,QRIS,Dibayar,Dibayar,Kurir,1,19000,10000,29000,synthetic
+ABT-SYN-00594,2026-11-16 04:25:57,CUS-SYN-0225,online,QRIS,Dibayar,Selesai,Kurir,2,31000,5000,36000,synthetic
+ABT-SYN-00595,2026-11-02 22:32:28,CUS-SYN-0280,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00596,2026-11-05 12:10:36,CUS-SYN-0191,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00597,2026-11-16 23:59:34,CUS-SYN-0473,online,QRIS,Dibayar,Selesai,Kurir,2,32000,0,32000,synthetic
+ABT-SYN-00598,2026-11-08 03:15:53,CUS-SYN-0313,online,QRIS,Gagal,Dibatalkan,Kurir,2,34000,0,34000,synthetic
+ABT-SYN-00599,2026-11-18 01:18:07,CUS-SYN-0002,offline,Tunai,Dibayar,Diproses,Diambil di outlet,4,58000,0,58000,synthetic
+ABT-SYN-00600,2026-11-27 19:52:38,CUS-SYN-0134,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,16000,5000,21000,synthetic
+ABT-SYN-00601,2026-11-17 11:33:35,CUS-SYN-0055,online,QRIS,Dibayar,Diproses,Diambil di outlet,4,41000,0,41000,synthetic
+ABT-SYN-00602,2026-11-08 17:56:48,CUS-SYN-0002,online,QRIS,Dibayar,Selesai,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00603,2026-11-19 20:54:40,CUS-SYN-0441,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,49000,0,49000,synthetic
+ABT-SYN-00604,2026-11-23 02:16:43,CUS-SYN-0315,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,3,54000,4000,58000,synthetic
+ABT-SYN-00605,2026-11-09 23:45:39,CUS-SYN-0261,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,10000,5000,15000,synthetic
+ABT-SYN-00606,2026-11-22 14:21:40,CUS-SYN-0358,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-00607,2026-11-20 07:37:17,CUS-SYN-0342,online,QRIS,Dibayar,Selesai,Kurir,3,34000,0,34000,synthetic
+ABT-SYN-00608,2026-11-02 05:07:45,CUS-SYN-0472,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,20000,0,20000,synthetic
+ABT-SYN-00609,2026-11-02 03:51:58,CUS-SYN-0140,online,QRIS,Dibayar,Diproses,Kurir,2,29000,0,29000,synthetic
+ABT-SYN-00610,2026-11-14 05:00:45,CUS-SYN-0266,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,18000,5000,23000,synthetic
+ABT-SYN-00611,2026-11-13 08:50:49,CUS-SYN-0421,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00612,2026-11-10 20:19:47,CUS-SYN-0018,online,QRIS,Dibayar,Selesai,Kurir,4,67000,5000,72000,synthetic
+ABT-SYN-00613,2026-11-13 00:19:56,CUS-SYN-0166,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,18000,0,18000,synthetic
+ABT-SYN-00614,2026-11-04 17:29:56,CUS-SYN-0346,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,38000,9000,47000,synthetic
+ABT-SYN-00615,2026-11-29 22:27:20,CUS-SYN-0022,online,QRIS,Dibayar,Selesai,Kurir,2,30000,4000,34000,synthetic
+ABT-SYN-00616,2026-11-28 06:51:31,CUS-SYN-0489,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,33000,0,33000,synthetic
+ABT-SYN-00617,2026-11-04 05:13:28,CUS-SYN-0227,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,16000,4000,20000,synthetic
+ABT-SYN-00618,2026-11-16 09:06:08,CUS-SYN-0387,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,30000,4000,34000,synthetic
+ABT-SYN-00619,2026-11-04 00:05:12,CUS-SYN-0476,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-00620,2026-11-05 01:20:54,CUS-SYN-0062,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,19000,5000,24000,synthetic
+ABT-SYN-00621,2026-11-20 10:45:17,CUS-SYN-0431,online,QRIS,Dibayar,Diproses,Kurir,6,122000,12000,134000,synthetic
+ABT-SYN-00622,2026-11-04 05:25:25,CUS-SYN-0362,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,30000,0,30000,synthetic
+ABT-SYN-00623,2026-11-18 09:48:11,CUS-SYN-0355,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,19000,9000,28000,synthetic
+ABT-SYN-00624,2026-11-15 01:40:22,CUS-SYN-0265,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,35000,0,35000,synthetic
+ABT-SYN-00625,2026-11-27 21:17:00,CUS-SYN-0165,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,32000,9000,41000,synthetic
+ABT-SYN-00626,2026-11-24 20:13:43,CUS-SYN-0305,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,1,23000,9000,32000,synthetic
+ABT-SYN-00627,2026-11-16 18:15:22,CUS-SYN-0474,online,QRIS,Dibayar,Selesai,Kurir,2,26000,5000,31000,synthetic
+ABT-SYN-00628,2026-11-13 19:50:16,CUS-SYN-0370,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,14000,4000,18000,synthetic
+ABT-SYN-00629,2026-11-15 01:48:29,CUS-SYN-0255,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,10000,4000,14000,synthetic
+ABT-SYN-00630,2026-11-09 09:32:01,CUS-SYN-0349,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,19000,4000,23000,synthetic
+ABT-SYN-00631,2026-11-16 08:48:48,CUS-SYN-0275,online,QRIS,Dibayar,Selesai,Kurir,3,34000,5000,39000,synthetic
+ABT-SYN-00632,2026-11-02 09:05:12,CUS-SYN-0239,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-00633,2026-11-21 01:20:46,CUS-SYN-0048,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,51000,0,51000,synthetic
+ABT-SYN-00634,2026-11-22 04:26:56,CUS-SYN-0411,online,QRIS,Gagal,Dibatalkan,Kurir,3,51000,0,51000,synthetic
+ABT-SYN-00635,2026-11-28 20:59:55,CUS-SYN-0064,online,QRIS,Dibayar,Selesai,Kurir,2,19000,16000,35000,synthetic
+ABT-SYN-00636,2026-11-23 11:26:58,CUS-SYN-0228,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00637,2026-11-25 15:38:59,CUS-SYN-0484,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,41000,12000,53000,synthetic
+ABT-SYN-00638,2026-11-25 07:06:42,CUS-SYN-0001,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,32000,10000,42000,synthetic
+ABT-SYN-00639,2026-11-13 08:07:17,CUS-SYN-0043,online,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,63000,0,63000,synthetic
+ABT-SYN-00640,2026-11-17 02:37:41,CUS-SYN-0185,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00641,2026-11-26 23:15:50,CUS-SYN-0007,online,QRIS,Dibayar,Selesai,Kurir,3,48000,4000,52000,synthetic
+ABT-SYN-00642,2026-11-25 09:59:10,CUS-SYN-0114,offline,QRIS,Gagal,Dibatalkan,Diambil di outlet,2,20000,5000,25000,synthetic
+ABT-SYN-00643,2026-11-07 16:32:42,CUS-SYN-0136,online,QRIS,Dibayar,Selesai,Kurir,2,39000,0,39000,synthetic
+ABT-SYN-00644,2026-11-24 11:25:28,CUS-SYN-0006,online,QRIS,Dibayar,Diproses,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00645,2026-11-14 09:00:03,CUS-SYN-0074,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,25000,4000,29000,synthetic
+ABT-SYN-00646,2026-11-20 08:43:37,CUS-SYN-0004,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,28000,0,28000,synthetic
+ABT-SYN-00647,2026-11-30 03:13:14,CUS-SYN-0226,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,40000,0,40000,synthetic
+ABT-SYN-00648,2026-11-11 08:01:13,CUS-SYN-0357,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,24000,5000,29000,synthetic
+ABT-SYN-00649,2026-11-02 06:34:30,CUS-SYN-0500,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,5,81000,0,81000,synthetic
+ABT-SYN-00650,2026-11-11 10:49:25,CUS-SYN-0359,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,26000,16000,42000,synthetic
+ABT-SYN-00651,2026-11-14 13:42:41,CUS-SYN-0130,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,21000,4000,25000,synthetic
+ABT-SYN-00652,2026-11-15 10:38:38,CUS-SYN-0136,online,QRIS,Gagal,Dibatalkan,Kurir,1,10000,4000,14000,synthetic
+ABT-SYN-00653,2026-11-11 16:11:07,CUS-SYN-0172,online,Tunai,Dibayar,Selesai,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-00654,2026-11-30 06:16:36,CUS-SYN-0394,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,2,37000,0,37000,synthetic
+ABT-SYN-00655,2026-11-06 01:49:28,CUS-SYN-0262,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00656,2026-11-24 01:33:18,CUS-SYN-0099,online,QRIS,Dibayar,Selesai,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-00657,2026-11-15 01:18:21,CUS-SYN-0352,offline,QRIS,Gagal,Dibatalkan,Diambil di outlet,2,39000,0,39000,synthetic
+ABT-SYN-00658,2026-11-10 00:48:39,CUS-SYN-0427,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,48000,0,48000,synthetic
+ABT-SYN-00659,2026-11-23 17:09:38,CUS-SYN-0282,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,8000,0,8000,synthetic
+ABT-SYN-00660,2026-11-27 21:40:32,CUS-SYN-0120,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00661,2026-11-22 17:37:00,CUS-SYN-0080,online,QRIS,Dibayar,Diproses,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-00662,2026-11-05 05:48:08,CUS-SYN-0415,online,QRIS,Dibayar,Dibayar,Kurir,3,46000,0,46000,synthetic
+ABT-SYN-00663,2026-11-11 10:54:39,CUS-SYN-0266,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,21000,5000,26000,synthetic
+ABT-SYN-00664,2026-11-18 14:39:59,CUS-SYN-0087,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,19000,9000,28000,synthetic
+ABT-SYN-00665,2026-11-06 07:49:50,CUS-SYN-0485,online,QRIS,Dibayar,Selesai,Kurir,1,18000,9000,27000,synthetic
+ABT-SYN-00666,2026-11-21 02:02:48,CUS-SYN-0451,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,8000,0,8000,synthetic
+ABT-SYN-00667,2026-11-10 19:48:25,CUS-SYN-0066,online,QRIS,Dibayar,Selesai,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00668,2026-11-11 05:21:29,CUS-SYN-0328,online,QRIS,Dibayar,Diproses,Kurir,2,46000,17000,63000,synthetic
+ABT-SYN-00669,2026-11-02 16:58:16,CUS-SYN-0421,online,QRIS,Dibayar,Dibayar,Kurir,4,57000,4000,61000,synthetic
+ABT-SYN-00670,2026-11-24 06:44:33,CUS-SYN-0065,online,QRIS,Dibayar,Diproses,Diambil di outlet,2,14000,9000,23000,synthetic
+ABT-SYN-00671,2026-11-11 21:42:32,CUS-SYN-0128,online,QRIS,Dibayar,Selesai,Kurir,1,14000,5000,19000,synthetic
+ABT-SYN-00672,2026-11-22 20:03:33,CUS-SYN-0048,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00673,2026-11-05 04:21:46,CUS-SYN-0142,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,2,28000,4000,32000,synthetic
+ABT-SYN-00674,2026-11-23 00:53:49,CUS-SYN-0358,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,20000,5000,25000,synthetic
+ABT-SYN-00675,2026-11-23 00:31:58,CUS-SYN-0078,online,QRIS,Dibayar,Selesai,Kurir,1,21000,0,21000,synthetic
+ABT-SYN-00676,2026-11-04 11:01:18,CUS-SYN-0302,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,18000,5000,23000,synthetic
+ABT-SYN-00677,2026-11-18 20:14:27,CUS-SYN-0454,offline,QRIS,Dibayar,Diproses,Diambil di outlet,3,51000,0,51000,synthetic
+ABT-SYN-00678,2026-11-12 12:30:18,CUS-SYN-0194,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00679,2026-11-03 02:58:23,CUS-SYN-0396,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,45000,5000,50000,synthetic
+ABT-SYN-00680,2026-11-03 15:04:04,CUS-SYN-0251,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,14000,4000,18000,synthetic
+ABT-SYN-00681,2026-11-10 12:04:04,CUS-SYN-0030,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,34000,0,34000,synthetic
+ABT-SYN-00682,2026-11-28 23:27:52,CUS-SYN-0084,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00683,2026-11-21 20:59:21,CUS-SYN-0023,online,Tunai,Dibayar,Diproses,Kurir,1,10000,12000,22000,synthetic
+ABT-SYN-00684,2026-11-15 11:45:09,CUS-SYN-0276,online,QRIS,Dibayar,Dibayar,Diambil di outlet,2,39000,9000,48000,synthetic
+ABT-SYN-00685,2026-11-19 15:20:05,CUS-SYN-0428,offline,Tunai,Dibayar,Diproses,Diambil di outlet,2,42000,0,42000,synthetic
+ABT-SYN-00686,2026-11-20 21:15:49,CUS-SYN-0317,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,8000,17000,25000,synthetic
+ABT-SYN-00687,2026-11-22 11:08:50,CUS-SYN-0010,online,QRIS,Dibayar,Selesai,Kurir,1,15000,8000,23000,synthetic
+ABT-SYN-00688,2026-11-02 13:07:47,CUS-SYN-0186,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,37000,16000,53000,synthetic
+ABT-SYN-00689,2026-11-18 07:43:17,CUS-SYN-0192,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00690,2026-11-13 15:35:29,CUS-SYN-0171,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,37000,0,37000,synthetic
+ABT-SYN-00691,2026-11-03 01:02:40,CUS-SYN-0355,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,32000,5000,37000,synthetic
+ABT-SYN-00692,2026-11-01 11:49:23,CUS-SYN-0486,online,QRIS,Dibayar,Dibayar,Kurir,3,55000,0,55000,synthetic
+ABT-SYN-00693,2026-11-22 01:04:52,CUS-SYN-0219,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,2,32000,5000,37000,synthetic
+ABT-SYN-00694,2026-11-17 15:34:53,CUS-SYN-0212,online,Tunai,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00695,2026-11-20 01:11:00,CUS-SYN-0281,online,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00696,2026-11-29 19:18:20,CUS-SYN-0168,offline,Tunai,Gagal,Dibatalkan,Diambil di outlet,3,22000,0,22000,synthetic
+ABT-SYN-00697,2026-11-21 05:57:59,CUS-SYN-0336,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-00698,2026-11-25 20:59:17,CUS-SYN-0186,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,33000,4000,37000,synthetic
+ABT-SYN-00699,2026-11-24 08:59:40,CUS-SYN-0283,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,44000,0,44000,synthetic
+ABT-SYN-00700,2026-11-13 04:15:01,CUS-SYN-0075,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00701,2026-11-11 06:24:48,CUS-SYN-0295,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00702,2026-11-25 11:04:58,CUS-SYN-0023,offline,Tunai,Dibayar,Selesai,Diambil di outlet,3,58000,9000,67000,synthetic
+ABT-SYN-00703,2026-11-28 04:39:47,CUS-SYN-0124,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,5,96000,5000,101000,synthetic
+ABT-SYN-00704,2026-11-04 03:29:16,CUS-SYN-0459,online,QRIS,Dibayar,Diproses,Kurir,2,39000,0,39000,synthetic
+ABT-SYN-00705,2026-11-07 23:39:12,CUS-SYN-0402,online,Tunai,Dibayar,Selesai,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00706,2026-11-13 13:35:16,CUS-SYN-0349,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,21000,4000,25000,synthetic
+ABT-SYN-00707,2026-11-15 15:45:47,CUS-SYN-0404,online,QRIS,Dibayar,Selesai,Kurir,1,19000,5000,24000,synthetic
+ABT-SYN-00708,2026-11-17 17:43:41,CUS-SYN-0217,online,QRIS,Gagal,Dibatalkan,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00709,2026-11-08 20:54:58,CUS-SYN-0220,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,33000,4000,37000,synthetic
+ABT-SYN-00710,2026-11-11 08:38:42,CUS-SYN-0002,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00711,2026-11-09 13:36:05,CUS-SYN-0371,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,51000,0,51000,synthetic
+ABT-SYN-00712,2026-11-26 05:00:11,CUS-SYN-0454,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00713,2026-11-26 05:47:00,CUS-SYN-0295,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-00714,2026-11-02 13:05:49,CUS-SYN-0486,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,27000,5000,32000,synthetic
+ABT-SYN-00715,2026-11-03 17:36:29,CUS-SYN-0268,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,47000,0,47000,synthetic
+ABT-SYN-00716,2026-11-22 02:42:26,CUS-SYN-0312,offline,Tunai,Gagal,Dibatalkan,Diambil di outlet,2,36000,0,36000,synthetic
+ABT-SYN-00717,2026-11-06 02:30:00,CUS-SYN-0182,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,39000,4000,43000,synthetic
+ABT-SYN-00718,2026-11-26 14:04:15,CUS-SYN-0407,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,18000,5000,23000,synthetic
+ABT-SYN-00719,2026-11-24 20:26:52,CUS-SYN-0086,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,18000,0,18000,synthetic
+ABT-SYN-00720,2026-11-03 12:46:49,CUS-SYN-0344,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,42000,4000,46000,synthetic
+ABT-SYN-00721,2026-11-09 18:31:28,CUS-SYN-0444,online,QRIS,Dibayar,Diproses,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00722,2026-11-09 17:08:32,CUS-SYN-0346,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,37000,0,37000,synthetic
+ABT-SYN-00723,2026-11-08 17:19:26,CUS-SYN-0390,offline,Tunai,Gagal,Dibatalkan,Diambil di outlet,4,58000,10000,68000,synthetic
+ABT-SYN-00724,2026-11-25 10:32:54,CUS-SYN-0473,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00725,2026-11-04 22:23:21,CUS-SYN-0170,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00726,2026-11-25 00:27:02,CUS-SYN-0388,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,4000,14000,synthetic
+ABT-SYN-00727,2026-11-07 23:17:32,CUS-SYN-0002,online,QRIS,Dibayar,Selesai,Kurir,2,42000,0,42000,synthetic
+ABT-SYN-00728,2026-11-14 08:34:57,CUS-SYN-0123,online,QRIS,Gagal,Dibatalkan,Kurir,1,14000,5000,19000,synthetic
+ABT-SYN-00729,2026-11-14 20:36:41,CUS-SYN-0001,offline,QRIS,Dibayar,Diproses,Diambil di outlet,3,60000,10000,70000,synthetic
+ABT-SYN-00730,2026-11-08 07:22:15,CUS-SYN-0489,online,QRIS,Dibayar,Selesai,Kurir,2,24000,12000,36000,synthetic
+ABT-SYN-00731,2026-11-04 07:12:57,CUS-SYN-0324,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00732,2026-11-09 03:28:00,CUS-SYN-0491,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,17000,36000,synthetic
+ABT-SYN-00733,2026-11-21 19:41:01,CUS-SYN-0308,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00734,2026-11-23 04:49:08,CUS-SYN-0033,online,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,10000,24000,synthetic
+ABT-SYN-00735,2026-11-02 11:42:54,CUS-SYN-0363,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,18000,0,18000,synthetic
+ABT-SYN-00736,2026-11-28 03:29:37,CUS-SYN-0474,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,8000,4000,12000,synthetic
+ABT-SYN-00737,2026-11-29 05:45:58,CUS-SYN-0290,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,4000,18000,synthetic
+ABT-SYN-00738,2026-11-28 18:14:48,CUS-SYN-0325,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,14000,4000,18000,synthetic
+ABT-SYN-00739,2026-11-06 05:57:44,CUS-SYN-0142,online,QRIS,Dibayar,Selesai,Kurir,2,46000,0,46000,synthetic
+ABT-SYN-00740,2026-11-19 02:02:53,CUS-SYN-0257,online,QRIS,Dibayar,Selesai,Kurir,2,44000,5000,49000,synthetic
+ABT-SYN-00741,2026-11-10 10:55:19,CUS-SYN-0112,online,QRIS,Gagal,Dibatalkan,Kurir,2,30000,4000,34000,synthetic
+ABT-SYN-00742,2026-11-06 20:18:51,CUS-SYN-0270,online,QRIS,Dibayar,Selesai,Kurir,1,21000,0,21000,synthetic
+ABT-SYN-00743,2026-11-08 00:10:57,CUS-SYN-0017,online,QRIS,Dibayar,Selesai,Kurir,3,26000,9000,35000,synthetic
+ABT-SYN-00744,2026-11-14 21:08:13,CUS-SYN-0224,online,QRIS,Dibayar,Selesai,Kurir,1,15000,0,15000,synthetic
+ABT-SYN-00745,2026-11-26 06:12:34,CUS-SYN-0319,offline,QRIS,Gagal,Dibatalkan,Diambil di outlet,3,60000,4000,64000,synthetic
+ABT-SYN-00746,2026-11-24 17:02:58,CUS-SYN-0406,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-00747,2026-11-02 01:33:05,CUS-SYN-0475,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,9000,19000,synthetic
+ABT-SYN-00748,2026-11-23 12:31:05,CUS-SYN-0187,online,QRIS,Dibayar,Selesai,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-00749,2026-11-02 12:17:07,CUS-SYN-0027,online,QRIS,Dibayar,Selesai,Kurir,1,16000,4000,20000,synthetic
+ABT-SYN-00750,2026-11-16 06:45:41,CUS-SYN-0184,online,QRIS,Dibayar,Selesai,Kurir,5,63000,5000,68000,synthetic
+ABT-SYN-00751,2026-11-20 21:42:54,CUS-SYN-0186,online,QRIS,Dibayar,Selesai,Kurir,1,15000,0,15000,synthetic
+ABT-SYN-00752,2026-11-20 02:54:02,CUS-SYN-0084,online,QRIS,Dibayar,Selesai,Kurir,3,51000,0,51000,synthetic
+ABT-SYN-00753,2026-11-04 14:22:39,CUS-SYN-0173,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,37000,17000,54000,synthetic
+ABT-SYN-00754,2026-11-10 22:40:14,CUS-SYN-0016,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,35000,0,35000,synthetic
+ABT-SYN-00755,2026-11-24 07:59:28,CUS-SYN-0470,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,37000,5000,42000,synthetic
+ABT-SYN-00756,2026-11-09 19:06:26,CUS-SYN-0343,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00757,2026-11-17 16:10:35,CUS-SYN-0416,online,QRIS,Dibayar,Dibayar,Diambil di outlet,2,26000,5000,31000,synthetic
+ABT-SYN-00758,2026-11-25 22:57:19,CUS-SYN-0058,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,15000,10000,25000,synthetic
+ABT-SYN-00759,2026-11-17 11:41:21,CUS-SYN-0168,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,44000,0,44000,synthetic
+ABT-SYN-00760,2026-11-21 00:22:47,CUS-SYN-0249,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,38000,0,38000,synthetic
+ABT-SYN-00761,2026-11-21 01:02:37,CUS-SYN-0274,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,28000,10000,38000,synthetic
+ABT-SYN-00762,2026-11-10 05:36:46,CUS-SYN-0357,offline,Tunai,Dibayar,Selesai,Diambil di outlet,4,80000,4000,84000,synthetic
+ABT-SYN-00763,2026-11-03 02:38:27,CUS-SYN-0047,online,QRIS,Gagal,Dibatalkan,Kurir,2,28000,0,28000,synthetic
+ABT-SYN-00764,2026-11-18 01:15:59,CUS-SYN-0483,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,4,62000,0,62000,synthetic
+ABT-SYN-00765,2026-11-22 12:19:51,CUS-SYN-0383,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00766,2026-11-11 02:00:51,CUS-SYN-0397,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,38000,9000,47000,synthetic
+ABT-SYN-00767,2026-11-02 10:14:58,CUS-SYN-0460,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,15000,0,15000,synthetic
+ABT-SYN-00768,2026-11-23 17:14:07,CUS-SYN-0181,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00769,2026-11-25 04:43:50,CUS-SYN-0406,online,QRIS,Dibayar,Selesai,Kurir,3,39000,0,39000,synthetic
+ABT-SYN-00770,2026-11-17 07:43:00,CUS-SYN-0466,online,QRIS,Dibayar,Diproses,Kurir,3,37000,0,37000,synthetic
+ABT-SYN-00771,2026-11-09 21:46:33,CUS-SYN-0285,online,QRIS,Dibayar,Selesai,Kurir,1,10000,12000,22000,synthetic
+ABT-SYN-00772,2026-11-08 05:06:17,CUS-SYN-0082,online,QRIS,Dibayar,Selesai,Kurir,2,38000,5000,43000,synthetic
+ABT-SYN-00773,2026-11-29 10:46:28,CUS-SYN-0375,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,61000,0,61000,synthetic
+ABT-SYN-00774,2026-11-03 11:53:13,CUS-SYN-0092,online,QRIS,Dibayar,Selesai,Kurir,2,30000,5000,35000,synthetic
+ABT-SYN-00775,2026-11-18 05:57:23,CUS-SYN-0356,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00776,2026-11-29 12:51:40,CUS-SYN-0434,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,36000,12000,48000,synthetic
+ABT-SYN-00777,2026-11-29 08:27:39,CUS-SYN-0402,online,QRIS,Dibayar,Diproses,Kurir,2,37000,0,37000,synthetic
+ABT-SYN-00778,2026-11-17 00:45:51,CUS-SYN-0425,online,QRIS,Dibayar,Selesai,Kurir,2,38000,0,38000,synthetic
+ABT-SYN-00779,2026-11-07 22:21:37,CUS-SYN-0039,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00780,2026-11-12 00:03:18,CUS-SYN-0494,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,4000,27000,synthetic
+ABT-SYN-00781,2026-11-26 18:33:31,CUS-SYN-0035,online,QRIS,Dibayar,Diproses,Kurir,2,28000,0,28000,synthetic
+ABT-SYN-00782,2026-11-25 13:53:33,CUS-SYN-0025,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,14000,5000,19000,synthetic
+ABT-SYN-00783,2026-11-03 12:23:15,CUS-SYN-0240,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,54000,4000,58000,synthetic
+ABT-SYN-00784,2026-11-19 04:19:31,CUS-SYN-0475,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00785,2026-11-10 19:14:47,CUS-SYN-0137,online,Tunai,Dibayar,Selesai,Kurir,1,18000,9000,27000,synthetic
+ABT-SYN-00786,2026-11-19 06:36:59,CUS-SYN-0493,online,QRIS,Dibayar,Selesai,Kurir,2,37000,5000,42000,synthetic
+ABT-SYN-00787,2026-11-23 01:56:24,CUS-SYN-0064,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-00788,2026-11-04 12:15:11,CUS-SYN-0397,online,QRIS,Dibayar,Diproses,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00789,2026-11-11 11:20:43,CUS-SYN-0239,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,35000,0,35000,synthetic
+ABT-SYN-00790,2026-11-12 07:20:35,CUS-SYN-0098,online,QRIS,Dibayar,Selesai,Diambil di outlet,5,74000,0,74000,synthetic
+ABT-SYN-00791,2026-11-04 15:29:54,CUS-SYN-0063,online,QRIS,Dibayar,Selesai,Kurir,3,49000,5000,54000,synthetic
+ABT-SYN-00792,2026-11-22 20:35:33,CUS-SYN-0331,online,QRIS,Dibayar,Selesai,Kurir,2,30000,5000,35000,synthetic
+ABT-SYN-00793,2026-11-11 00:49:46,CUS-SYN-0069,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,19000,4000,23000,synthetic
+ABT-SYN-00794,2026-11-23 07:12:49,CUS-SYN-0211,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-00795,2026-11-03 09:06:46,CUS-SYN-0090,online,QRIS,Dibayar,Selesai,Kurir,1,10000,5000,15000,synthetic
+ABT-SYN-00796,2026-11-08 08:16:42,CUS-SYN-0309,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,24000,0,24000,synthetic
+ABT-SYN-00797,2026-11-18 16:06:16,CUS-SYN-0301,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00798,2026-11-02 03:56:07,CUS-SYN-0395,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,20000,0,20000,synthetic
+ABT-SYN-00799,2026-11-16 19:20:30,CUS-SYN-0432,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,15000,12000,27000,synthetic
+ABT-SYN-00800,2026-11-18 16:28:40,CUS-SYN-0438,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,14000,4000,18000,synthetic
+ABT-SYN-00801,2026-11-11 15:58:05,CUS-SYN-0041,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,19000,5000,24000,synthetic
+ABT-SYN-00802,2026-11-01 23:01:13,CUS-SYN-0299,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,19000,4000,23000,synthetic
+ABT-SYN-00803,2026-11-19 05:10:16,CUS-SYN-0093,offline,Tunai,Dibayar,Diproses,Diambil di outlet,2,30000,5000,35000,synthetic
+ABT-SYN-00804,2026-11-16 07:45:41,CUS-SYN-0237,online,QRIS,Dibayar,Selesai,Kurir,2,35000,10000,45000,synthetic
+ABT-SYN-00805,2026-11-11 12:32:48,CUS-SYN-0246,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,1,23000,5000,28000,synthetic
+ABT-SYN-00806,2026-11-17 02:35:00,CUS-SYN-0019,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00807,2026-11-29 12:55:42,CUS-SYN-0160,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,52000,0,52000,synthetic
+ABT-SYN-00808,2026-11-09 06:55:43,CUS-SYN-0311,online,QRIS,Dibayar,Diproses,Diambil di outlet,2,30000,0,30000,synthetic
+ABT-SYN-00809,2026-11-21 11:58:03,CUS-SYN-0221,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,21000,17000,38000,synthetic
+ABT-SYN-00810,2026-11-29 03:15:25,CUS-SYN-0109,online,QRIS,Dibayar,Diproses,Kurir,2,32000,5000,37000,synthetic
+ABT-SYN-00811,2026-11-28 01:31:41,CUS-SYN-0362,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,47000,0,47000,synthetic
+ABT-SYN-00812,2026-11-30 06:13:48,CUS-SYN-0188,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,42000,0,42000,synthetic
+ABT-SYN-00813,2026-11-15 10:08:51,CUS-SYN-0433,online,QRIS,Dibayar,Dibayar,Diambil di outlet,1,10000,4000,14000,synthetic
+ABT-SYN-00814,2026-11-26 15:17:17,CUS-SYN-0285,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00815,2026-11-06 03:01:56,CUS-SYN-0442,online,QRIS,Dibayar,Selesai,Kurir,3,34000,0,34000,synthetic
+ABT-SYN-00816,2026-11-02 12:23:59,CUS-SYN-0245,online,QRIS,Dibayar,Selesai,Kurir,3,47000,0,47000,synthetic
+ABT-SYN-00817,2026-11-07 19:17:10,CUS-SYN-0488,offline,Tunai,Dibayar,Selesai,Diambil di outlet,3,52000,4000,56000,synthetic
+ABT-SYN-00818,2026-11-07 16:54:29,CUS-SYN-0381,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,4,49000,0,49000,synthetic
+ABT-SYN-00819,2026-11-10 02:26:33,CUS-SYN-0023,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,21000,9000,30000,synthetic
+ABT-SYN-00820,2026-11-12 19:21:46,CUS-SYN-0291,offline,Tunai,Dibayar,Selesai,Diambil di outlet,4,58000,9000,67000,synthetic
+ABT-SYN-00821,2026-11-10 17:28:44,CUS-SYN-0098,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,21000,5000,26000,synthetic
+ABT-SYN-00822,2026-11-18 02:32:00,CUS-SYN-0064,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,15000,0,15000,synthetic
+ABT-SYN-00823,2026-11-27 10:23:39,CUS-SYN-0013,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,33000,4000,37000,synthetic
+ABT-SYN-00824,2026-11-04 20:42:19,CUS-SYN-0194,online,Tunai,Dibayar,Selesai,Kurir,3,62000,0,62000,synthetic
+ABT-SYN-00825,2026-11-21 11:23:18,CUS-SYN-0493,online,QRIS,Dibayar,Selesai,Kurir,1,14000,4000,18000,synthetic
+ABT-SYN-00826,2026-11-08 13:50:47,CUS-SYN-0481,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,3,55000,5000,60000,synthetic
+ABT-SYN-00827,2026-11-13 12:35:00,CUS-SYN-0348,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,60000,0,60000,synthetic
+ABT-SYN-00828,2026-11-07 19:44:24,CUS-SYN-0057,online,QRIS,Gagal,Dibatalkan,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00829,2026-11-09 22:56:33,CUS-SYN-0116,online,QRIS,Dibayar,Selesai,Kurir,1,15000,0,15000,synthetic
+ABT-SYN-00830,2026-11-28 02:41:57,CUS-SYN-0082,online,QRIS,Dibayar,Diproses,Kurir,2,24000,0,24000,synthetic
+ABT-SYN-00831,2026-11-14 19:05:21,CUS-SYN-0214,online,QRIS,Dibayar,Selesai,Kurir,2,34000,0,34000,synthetic
+ABT-SYN-00832,2026-11-29 01:01:33,CUS-SYN-0261,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,14000,9000,23000,synthetic
+ABT-SYN-00833,2026-11-24 06:52:44,CUS-SYN-0422,offline,QRIS,Dibayar,Selesai,Diambil di outlet,7,141000,5000,146000,synthetic
+ABT-SYN-00834,2026-11-05 10:43:31,CUS-SYN-0489,online,QRIS,Dibayar,Selesai,Kurir,5,85000,0,85000,synthetic
+ABT-SYN-00835,2026-11-08 14:53:23,CUS-SYN-0153,online,QRIS,Gagal,Dibatalkan,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00836,2026-11-29 18:55:47,CUS-SYN-0188,online,QRIS,Dibayar,Selesai,Kurir,1,8000,5000,13000,synthetic
+ABT-SYN-00837,2026-11-07 03:33:02,CUS-SYN-0105,online,QRIS,Dibayar,Selesai,Kurir,2,32000,0,32000,synthetic
+ABT-SYN-00838,2026-11-06 11:55:31,CUS-SYN-0358,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,32000,4000,36000,synthetic
+ABT-SYN-00839,2026-11-01 23:13:09,CUS-SYN-0023,offline,QRIS,Dibayar,Selesai,Diambil di outlet,4,70000,4000,74000,synthetic
+ABT-SYN-00840,2026-11-06 19:21:12,CUS-SYN-0040,online,QRIS,Dibayar,Diproses,Kurir,2,38000,5000,43000,synthetic
+ABT-SYN-00841,2026-11-10 01:01:49,CUS-SYN-0395,online,QRIS,Dibayar,Selesai,Kurir,2,18000,5000,23000,synthetic
+ABT-SYN-00842,2026-11-28 06:32:17,CUS-SYN-0286,online,QRIS,Dibayar,Selesai,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00843,2026-11-11 03:36:51,CUS-SYN-0340,online,QRIS,Dibayar,Dibayar,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00844,2026-11-02 02:49:08,CUS-SYN-0307,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-00845,2026-11-18 14:30:12,CUS-SYN-0419,online,QRIS,Dibayar,Selesai,Kurir,2,35000,5000,40000,synthetic
+ABT-SYN-00846,2026-11-06 09:46:10,CUS-SYN-0156,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00847,2026-11-02 07:36:44,CUS-SYN-0382,online,QRIS,Dibayar,Selesai,Kurir,3,56000,0,56000,synthetic
+ABT-SYN-00848,2026-11-17 18:56:12,CUS-SYN-0500,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00849,2026-11-26 23:50:15,CUS-SYN-0444,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,37000,12000,49000,synthetic
+ABT-SYN-00850,2026-11-01 17:56:36,CUS-SYN-0393,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00851,2026-11-22 11:30:32,CUS-SYN-0064,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,20000,4000,24000,synthetic
+ABT-SYN-00852,2026-11-14 10:59:56,CUS-SYN-0369,online,Tunai,Dibayar,Selesai,Diambil di outlet,2,36000,0,36000,synthetic
+ABT-SYN-00853,2026-11-08 13:33:35,CUS-SYN-0221,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-00854,2026-11-17 05:16:30,CUS-SYN-0378,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,37000,0,37000,synthetic
+ABT-SYN-00855,2026-11-08 22:12:33,CUS-SYN-0124,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00856,2026-11-24 04:23:04,CUS-SYN-0294,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-00857,2026-11-25 20:57:10,CUS-SYN-0311,online,QRIS,Dibayar,Dibayar,Kurir,3,45000,0,45000,synthetic
+ABT-SYN-00858,2026-11-27 14:29:37,CUS-SYN-0378,online,QRIS,Dibayar,Selesai,Kurir,2,37000,16000,53000,synthetic
+ABT-SYN-00859,2026-11-14 00:50:57,CUS-SYN-0474,offline,Tunai,Dibayar,Diproses,Diambil di outlet,3,57000,0,57000,synthetic
+ABT-SYN-00860,2026-11-14 12:32:06,CUS-SYN-0346,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,37000,4000,41000,synthetic
+ABT-SYN-00861,2026-11-05 08:36:12,CUS-SYN-0126,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,3,57000,5000,62000,synthetic
+ABT-SYN-00862,2026-11-25 11:48:19,CUS-SYN-0256,online,QRIS,Dibayar,Selesai,Kurir,1,14000,16000,30000,synthetic
+ABT-SYN-00863,2026-11-25 23:33:00,CUS-SYN-0178,offline,QRIS,Dibayar,Diproses,Diambil di outlet,3,42000,0,42000,synthetic
+ABT-SYN-00864,2026-11-16 12:16:08,CUS-SYN-0074,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,19000,4000,23000,synthetic
+ABT-SYN-00865,2026-11-15 16:04:40,CUS-SYN-0338,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,49000,5000,54000,synthetic
+ABT-SYN-00866,2026-11-02 01:58:49,CUS-SYN-0328,online,QRIS,Dibayar,Diproses,Diambil di outlet,2,35000,5000,40000,synthetic
+ABT-SYN-00867,2026-11-11 10:07:59,CUS-SYN-0428,online,QRIS,Dibayar,Selesai,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00868,2026-11-07 14:25:03,CUS-SYN-0243,online,QRIS,Dibayar,Selesai,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00869,2026-11-18 04:47:26,CUS-SYN-0472,online,QRIS,Dibayar,Selesai,Kurir,2,39000,0,39000,synthetic
+ABT-SYN-00870,2026-11-21 19:43:41,CUS-SYN-0036,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,62000,5000,67000,synthetic
+ABT-SYN-00871,2026-11-23 11:35:45,CUS-SYN-0485,online,QRIS,Dibayar,Selesai,Kurir,2,39000,17000,56000,synthetic
+ABT-SYN-00872,2026-11-24 00:41:20,CUS-SYN-0249,online,QRIS,Dibayar,Selesai,Diambil di outlet,4,82000,0,82000,synthetic
+ABT-SYN-00873,2026-11-14 22:01:48,CUS-SYN-0025,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,4000,12000,16000,synthetic
+ABT-SYN-00874,2026-11-29 10:57:09,CUS-SYN-0498,offline,Tunai,Dibayar,Selesai,Diambil di outlet,3,48000,0,48000,synthetic
+ABT-SYN-00875,2026-11-17 09:20:40,CUS-SYN-0287,online,QRIS,Dibayar,Dibayar,Diambil di outlet,2,23000,0,23000,synthetic
+ABT-SYN-00876,2026-11-13 18:31:27,CUS-SYN-0368,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-00877,2026-11-07 19:23:45,CUS-SYN-0489,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,50000,5000,55000,synthetic
+ABT-SYN-00878,2026-11-20 14:30:09,CUS-SYN-0244,online,QRIS,Dibayar,Selesai,Kurir,4,61000,12000,73000,synthetic
+ABT-SYN-00879,2026-11-22 02:57:57,CUS-SYN-0150,online,Tunai,Dibayar,Selesai,Diambil di outlet,1,23000,4000,27000,synthetic
+ABT-SYN-00880,2026-11-14 22:34:55,CUS-SYN-0192,online,QRIS,Dibayar,Selesai,Kurir,4,46000,0,46000,synthetic
+ABT-SYN-00881,2026-11-25 03:50:52,CUS-SYN-0011,online,QRIS,Dibayar,Dibayar,Kurir,1,10000,5000,15000,synthetic
+ABT-SYN-00882,2026-11-28 23:19:56,CUS-SYN-0227,online,QRIS,Dibayar,Diproses,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00883,2026-11-14 21:11:02,CUS-SYN-0389,online,QRIS,Dibayar,Selesai,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00884,2026-11-04 20:54:46,CUS-SYN-0259,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,40000,0,40000,synthetic
+ABT-SYN-00885,2026-11-07 16:01:48,CUS-SYN-0305,online,QRIS,Dibayar,Dibayar,Diambil di outlet,1,18000,0,18000,synthetic
+ABT-SYN-00886,2026-11-07 04:50:53,CUS-SYN-0435,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,15000,0,15000,synthetic
+ABT-SYN-00887,2026-11-11 08:55:25,CUS-SYN-0484,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,24000,0,24000,synthetic
+ABT-SYN-00888,2026-11-26 09:09:37,CUS-SYN-0455,online,QRIS,Dibayar,Diproses,Kurir,2,20000,0,20000,synthetic
+ABT-SYN-00889,2026-11-03 14:28:21,CUS-SYN-0426,offline,Tunai,Dibayar,Diproses,Diambil di outlet,3,60000,0,60000,synthetic
+ABT-SYN-00890,2026-11-01 19:36:14,CUS-SYN-0019,online,QRIS,Dibayar,Diproses,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-00891,2026-11-06 08:18:42,CUS-SYN-0251,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-00892,2026-11-04 02:05:50,CUS-SYN-0463,online,QRIS,Dibayar,Diproses,Kurir,2,8000,0,8000,synthetic
+ABT-SYN-00893,2026-11-09 15:36:51,CUS-SYN-0177,online,QRIS,Dibayar,Diproses,Kurir,3,51000,0,51000,synthetic
+ABT-SYN-00894,2026-11-01 14:21:28,CUS-SYN-0006,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,28000,4000,32000,synthetic
+ABT-SYN-00895,2026-11-19 17:17:46,CUS-SYN-0300,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,56000,0,56000,synthetic
+ABT-SYN-00896,2026-11-14 22:04:54,CUS-SYN-0153,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00897,2026-11-04 08:17:11,CUS-SYN-0048,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00898,2026-11-03 14:29:15,CUS-SYN-0103,offline,QRIS,Dibayar,Diproses,Diambil di outlet,3,36000,5000,41000,synthetic
+ABT-SYN-00899,2026-11-07 06:56:07,CUS-SYN-0018,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,20000,0,20000,synthetic
+ABT-SYN-00900,2026-11-10 10:57:08,CUS-SYN-0341,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,14000,9000,23000,synthetic
+ABT-SYN-00901,2026-11-20 18:06:42,CUS-SYN-0311,online,QRIS,Dibayar,Selesai,Kurir,1,18000,5000,23000,synthetic
+ABT-SYN-00902,2026-11-03 07:45:47,CUS-SYN-0053,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,2,36000,5000,41000,synthetic
+ABT-SYN-00903,2026-11-20 07:52:39,CUS-SYN-0170,online,QRIS,Dibayar,Diproses,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00904,2026-11-06 05:13:50,CUS-SYN-0187,online,QRIS,Dibayar,Dibayar,Kurir,1,23000,10000,33000,synthetic
+ABT-SYN-00905,2026-11-03 17:18:13,CUS-SYN-0255,online,QRIS,Dibayar,Selesai,Kurir,2,37000,0,37000,synthetic
+ABT-SYN-00906,2026-11-03 06:49:48,CUS-SYN-0499,online,QRIS,Dibayar,Selesai,Kurir,2,30000,16000,46000,synthetic
+ABT-SYN-00907,2026-11-22 04:08:41,CUS-SYN-0262,online,QRIS,Dibayar,Selesai,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00908,2026-11-29 20:02:17,CUS-SYN-0482,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00909,2026-11-27 17:30:14,CUS-SYN-0195,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,16000,12000,28000,synthetic
+ABT-SYN-00910,2026-11-04 03:39:18,CUS-SYN-0199,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,37000,5000,42000,synthetic
+ABT-SYN-00911,2026-11-01 16:27:01,CUS-SYN-0360,offline,QRIS,Dibayar,Diproses,Diambil di outlet,3,38000,0,38000,synthetic
+ABT-SYN-00912,2026-11-06 12:37:27,CUS-SYN-0075,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,5,81000,5000,86000,synthetic
+ABT-SYN-00913,2026-11-24 01:32:10,CUS-SYN-0164,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,42000,0,42000,synthetic
+ABT-SYN-00914,2026-11-01 10:20:42,CUS-SYN-0219,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00915,2026-11-12 12:43:47,CUS-SYN-0082,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,52000,0,52000,synthetic
+ABT-SYN-00916,2026-11-10 15:31:06,CUS-SYN-0368,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,3,59000,0,59000,synthetic
+ABT-SYN-00917,2026-11-03 23:24:00,CUS-SYN-0029,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,8000,0,8000,synthetic
+ABT-SYN-00918,2026-11-09 22:57:15,CUS-SYN-0244,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,15000,0,15000,synthetic
+ABT-SYN-00919,2026-11-24 15:56:14,CUS-SYN-0477,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,10000,24000,synthetic
+ABT-SYN-00920,2026-11-13 09:48:31,CUS-SYN-0045,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00921,2026-11-23 09:41:13,CUS-SYN-0045,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-00922,2026-11-11 21:07:19,CUS-SYN-0461,online,QRIS,Dibayar,Selesai,Kurir,2,30000,0,30000,synthetic
+ABT-SYN-00923,2026-11-30 14:30:37,CUS-SYN-0130,online,QRIS,Dibayar,Selesai,Kurir,2,32000,5000,37000,synthetic
+ABT-SYN-00924,2026-11-09 00:14:49,CUS-SYN-0359,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,33000,0,33000,synthetic
+ABT-SYN-00925,2026-11-22 09:47:57,CUS-SYN-0138,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,15000,0,15000,synthetic
+ABT-SYN-00926,2026-11-08 16:58:36,CUS-SYN-0118,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,20000,17000,37000,synthetic
+ABT-SYN-00927,2026-11-13 16:03:34,CUS-SYN-0346,online,QRIS,Dibayar,Selesai,Kurir,2,29000,0,29000,synthetic
+ABT-SYN-00928,2026-11-04 11:29:07,CUS-SYN-0237,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,8000,0,8000,synthetic
+ABT-SYN-00929,2026-11-05 23:16:02,CUS-SYN-0373,online,QRIS,Dibayar,Selesai,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00930,2026-11-11 04:23:18,CUS-SYN-0446,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,12000,4000,16000,synthetic
+ABT-SYN-00931,2026-11-09 12:02:31,CUS-SYN-0292,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00932,2026-11-13 23:23:56,CUS-SYN-0062,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,4000,14000,synthetic
+ABT-SYN-00933,2026-11-05 09:34:23,CUS-SYN-0255,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00934,2026-11-22 11:18:24,CUS-SYN-0118,online,QRIS,Dibayar,Selesai,Kurir,1,19000,16000,35000,synthetic
+ABT-SYN-00935,2026-11-02 12:59:51,CUS-SYN-0156,offline,Tunai,Gagal,Dibatalkan,Diambil di outlet,1,10000,4000,14000,synthetic
+ABT-SYN-00936,2026-11-02 06:57:43,CUS-SYN-0283,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,32000,5000,37000,synthetic
+ABT-SYN-00937,2026-11-14 04:35:06,CUS-SYN-0412,online,QRIS,Dibayar,Diproses,Kurir,2,24000,0,24000,synthetic
+ABT-SYN-00938,2026-11-03 00:29:33,CUS-SYN-0123,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,19000,5000,24000,synthetic
+ABT-SYN-00939,2026-11-28 01:24:16,CUS-SYN-0409,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,9000,32000,synthetic
+ABT-SYN-00940,2026-11-18 20:46:49,CUS-SYN-0221,online,QRIS,Dibayar,Selesai,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-00941,2026-11-05 05:34:18,CUS-SYN-0101,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-00942,2026-11-10 18:05:35,CUS-SYN-0155,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,2,37000,0,37000,synthetic
+ABT-SYN-00943,2026-11-15 02:12:45,CUS-SYN-0056,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,4,63000,0,63000,synthetic
+ABT-SYN-00944,2026-11-08 08:49:00,CUS-SYN-0457,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,4,69000,0,69000,synthetic
+ABT-SYN-00945,2026-11-17 01:46:16,CUS-SYN-0238,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,37000,10000,47000,synthetic
+ABT-SYN-00946,2026-11-17 12:02:34,CUS-SYN-0353,online,QRIS,Dibayar,Selesai,Kurir,1,21000,5000,26000,synthetic
+ABT-SYN-00947,2026-11-09 12:20:39,CUS-SYN-0199,online,QRIS,Dibayar,Selesai,Kurir,3,53000,0,53000,synthetic
+ABT-SYN-00948,2026-11-09 17:54:11,CUS-SYN-0497,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,20000,0,20000,synthetic
+ABT-SYN-00949,2026-11-08 06:30:32,CUS-SYN-0349,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,1,18000,4000,22000,synthetic
+ABT-SYN-00950,2026-11-28 08:57:06,CUS-SYN-0043,online,QRIS,Dibayar,Diproses,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-00951,2026-11-11 14:07:13,CUS-SYN-0327,online,QRIS,Dibayar,Dibayar,Kurir,1,10000,10000,20000,synthetic
+ABT-SYN-00952,2026-11-21 19:51:04,CUS-SYN-0255,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,8000,4000,12000,synthetic
+ABT-SYN-00953,2026-11-13 06:53:22,CUS-SYN-0479,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-00954,2026-11-05 20:31:21,CUS-SYN-0279,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,2,32000,0,32000,synthetic
+ABT-SYN-00955,2026-11-17 18:39:37,CUS-SYN-0037,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,41000,4000,45000,synthetic
+ABT-SYN-00956,2026-11-09 06:29:32,CUS-SYN-0468,online,QRIS,Dibayar,Selesai,Kurir,2,30000,4000,34000,synthetic
+ABT-SYN-00957,2026-11-13 09:40:36,CUS-SYN-0255,online,QRIS,Dibayar,Selesai,Kurir,1,14000,4000,18000,synthetic
+ABT-SYN-00958,2026-11-30 11:55:00,CUS-SYN-0215,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,12000,22000,synthetic
+ABT-SYN-00959,2026-11-12 08:11:02,CUS-SYN-0396,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,3,49000,0,49000,synthetic
+ABT-SYN-00960,2026-11-06 17:52:14,CUS-SYN-0339,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,30000,4000,34000,synthetic
+ABT-SYN-00961,2026-11-19 17:00:48,CUS-SYN-0083,online,Tunai,Dibayar,Dibayar,Kurir,5,80000,8000,88000,synthetic
+ABT-SYN-00962,2026-11-28 01:37:08,CUS-SYN-0249,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-00963,2026-11-26 21:39:13,CUS-SYN-0135,offline,Tunai,Dibayar,Selesai,Diambil di outlet,3,48000,5000,53000,synthetic
+ABT-SYN-00964,2026-11-29 10:28:28,CUS-SYN-0312,online,QRIS,Dibayar,Diproses,Diambil di outlet,3,58000,0,58000,synthetic
+ABT-SYN-00965,2026-11-01 10:43:48,CUS-SYN-0376,online,QRIS,Dibayar,Selesai,Kurir,4,64000,0,64000,synthetic
+ABT-SYN-00966,2026-11-10 02:44:02,CUS-SYN-0493,offline,QRIS,Dibayar,Diproses,Diambil di outlet,3,47000,5000,52000,synthetic
+ABT-SYN-00967,2026-11-24 11:17:27,CUS-SYN-0204,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,18000,4000,22000,synthetic
+ABT-SYN-00968,2026-11-14 20:52:06,CUS-SYN-0249,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-00969,2026-11-22 08:21:17,CUS-SYN-0018,online,Tunai,Dibayar,Selesai,Kurir,2,24000,9000,33000,synthetic
+ABT-SYN-00970,2026-11-13 02:50:57,CUS-SYN-0181,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,35000,0,35000,synthetic
+ABT-SYN-00971,2026-11-10 19:19:50,CUS-SYN-0418,online,QRIS,Dibayar,Selesai,Kurir,1,18000,4000,22000,synthetic
+ABT-SYN-00972,2026-11-21 02:00:35,CUS-SYN-0465,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,39000,5000,44000,synthetic
+ABT-SYN-00973,2026-11-07 23:12:49,CUS-SYN-0017,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,30000,5000,35000,synthetic
+ABT-SYN-00974,2026-11-30 15:41:20,CUS-SYN-0125,offline,Tunai,Dibayar,Diproses,Diambil di outlet,2,46000,4000,50000,synthetic
+ABT-SYN-00975,2026-11-28 17:11:28,CUS-SYN-0485,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,40000,4000,44000,synthetic
+ABT-SYN-00976,2026-11-02 02:42:12,CUS-SYN-0146,online,QRIS,Dibayar,Selesai,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00977,2026-11-20 08:40:06,CUS-SYN-0373,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-00978,2026-11-07 07:13:37,CUS-SYN-0325,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,40000,0,40000,synthetic
+ABT-SYN-00979,2026-11-29 06:33:52,CUS-SYN-0173,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,53000,5000,58000,synthetic
+ABT-SYN-00980,2026-11-23 23:30:04,CUS-SYN-0400,online,QRIS,Dibayar,Selesai,Kurir,2,39000,0,39000,synthetic
+ABT-SYN-00981,2026-11-17 03:10:13,CUS-SYN-0196,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,12000,31000,synthetic
+ABT-SYN-00982,2026-11-17 11:22:54,CUS-SYN-0228,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-00983,2026-11-04 23:30:56,CUS-SYN-0390,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,3,60000,0,60000,synthetic
+ABT-SYN-00984,2026-11-22 17:06:48,CUS-SYN-0146,online,QRIS,Dibayar,Selesai,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00985,2026-11-28 18:13:14,CUS-SYN-0081,online,QRIS,Dibayar,Dibayar,Kurir,3,54000,5000,59000,synthetic
+ABT-SYN-00986,2026-11-29 11:35:52,CUS-SYN-0327,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,33000,0,33000,synthetic
+ABT-SYN-00987,2026-11-24 03:33:41,CUS-SYN-0148,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,42000,4000,46000,synthetic
+ABT-SYN-00988,2026-11-27 03:45:58,CUS-SYN-0195,online,QRIS,Dibayar,Selesai,Kurir,3,38000,17000,55000,synthetic
+ABT-SYN-00989,2026-11-15 20:24:42,CUS-SYN-0232,online,QRIS,Dibayar,Selesai,Kurir,5,52000,9000,61000,synthetic
+ABT-SYN-00990,2026-11-21 22:46:01,CUS-SYN-0067,online,QRIS,Dibayar,Selesai,Kurir,2,25000,0,25000,synthetic
+ABT-SYN-00991,2026-11-29 03:53:05,CUS-SYN-0110,online,QRIS,Dibayar,Diproses,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-00992,2026-11-14 07:34:48,CUS-SYN-0500,online,QRIS,Dibayar,Selesai,Kurir,2,8000,0,8000,synthetic
+ABT-SYN-00993,2026-11-04 18:38:30,CUS-SYN-0382,online,QRIS,Dibayar,Selesai,Kurir,4,72000,5000,77000,synthetic
+ABT-SYN-00994,2026-11-24 10:52:54,CUS-SYN-0145,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,18000,17000,35000,synthetic
+ABT-SYN-00995,2026-11-17 17:25:16,CUS-SYN-0122,offline,QRIS,Dibayar,Selesai,Diambil di outlet,5,77000,0,77000,synthetic
+ABT-SYN-00996,2026-11-14 06:44:25,CUS-SYN-0228,online,QRIS,Dibayar,Selesai,Kurir,2,36000,9000,45000,synthetic
+ABT-SYN-00997,2026-11-21 04:22:44,CUS-SYN-0067,online,QRIS,Dibayar,Selesai,Kurir,2,42000,0,42000,synthetic
+ABT-SYN-00998,2026-11-02 19:30:03,CUS-SYN-0208,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,49000,16000,65000,synthetic
+ABT-SYN-00999,2026-11-13 22:13:48,CUS-SYN-0158,online,QRIS,Dibayar,Selesai,Diambil di outlet,4,71000,4000,75000,synthetic
+ABT-SYN-01000,2026-11-16 11:13:32,CUS-SYN-0434,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,16000,5000,21000,synthetic
+ABT-SYN-01001,2026-11-28 11:18:07,CUS-SYN-0217,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,39000,0,39000,synthetic
+ABT-SYN-01002,2026-11-04 04:52:31,CUS-SYN-0193,online,QRIS,Dibayar,Selesai,Kurir,1,15000,12000,27000,synthetic
+ABT-SYN-01003,2026-11-03 21:19:45,CUS-SYN-0276,offline,QRIS,Gagal,Dibatalkan,Diambil di outlet,1,8000,0,8000,synthetic
+ABT-SYN-01004,2026-11-29 23:06:05,CUS-SYN-0396,online,QRIS,Gagal,Dibatalkan,Diambil di outlet,3,24000,0,24000,synthetic
+ABT-SYN-01005,2026-11-24 03:14:14,CUS-SYN-0164,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,5000,24000,synthetic
+ABT-SYN-01006,2026-11-11 12:45:22,CUS-SYN-0074,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,44000,0,44000,synthetic
+ABT-SYN-01007,2026-11-25 05:06:56,CUS-SYN-0466,offline,Tunai,Dibayar,Selesai,Diambil di outlet,3,54000,8000,62000,synthetic
+ABT-SYN-01008,2026-11-25 21:23:40,CUS-SYN-0351,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-01009,2026-11-07 23:31:28,CUS-SYN-0471,online,QRIS,Dibayar,Diproses,Kurir,2,32000,0,32000,synthetic
+ABT-SYN-01010,2026-11-15 20:56:18,CUS-SYN-0083,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,23000,5000,28000,synthetic
+ABT-SYN-01011,2026-11-30 01:21:36,CUS-SYN-0065,online,QRIS,Dibayar,Diproses,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-01012,2026-11-25 15:18:21,CUS-SYN-0385,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,21000,5000,26000,synthetic
+ABT-SYN-01013,2026-11-08 16:50:01,CUS-SYN-0031,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-01014,2026-11-04 18:58:53,CUS-SYN-0397,online,QRIS,Dibayar,Selesai,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-01015,2026-11-18 08:26:10,CUS-SYN-0232,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-01016,2026-11-03 00:41:51,CUS-SYN-0135,online,QRIS,Dibayar,Dibayar,Kurir,1,14000,0,14000,synthetic
+ABT-SYN-01017,2026-11-13 03:13:32,CUS-SYN-0093,online,QRIS,Dibayar,Dibayar,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-01018,2026-11-26 19:56:13,CUS-SYN-0154,online,QRIS,Dibayar,Selesai,Kurir,2,20000,0,20000,synthetic
+ABT-SYN-01019,2026-11-05 05:30:22,CUS-SYN-0115,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,4000,9000,13000,synthetic
+ABT-SYN-01020,2026-11-08 08:58:50,CUS-SYN-0251,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,42000,0,42000,synthetic
+ABT-SYN-01021,2026-11-06 19:34:16,CUS-SYN-0114,online,QRIS,Dibayar,Diproses,Kurir,1,8000,5000,13000,synthetic
+ABT-SYN-01022,2026-11-20 09:40:42,CUS-SYN-0176,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,42000,9000,51000,synthetic
+ABT-SYN-01023,2026-11-18 03:11:10,CUS-SYN-0018,online,QRIS,Dibayar,Selesai,Kurir,1,21000,4000,25000,synthetic
+ABT-SYN-01024,2026-11-03 09:02:36,CUS-SYN-0369,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-01025,2026-11-26 05:29:51,CUS-SYN-0260,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,12000,22000,synthetic
+ABT-SYN-01026,2026-11-15 19:57:25,CUS-SYN-0086,offline,Tunai,Dibayar,Diproses,Diambil di outlet,2,38000,0,38000,synthetic
+ABT-SYN-01027,2026-11-25 11:30:46,CUS-SYN-0033,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,37000,0,37000,synthetic
+ABT-SYN-01028,2026-11-11 02:36:53,CUS-SYN-0071,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,16000,9000,25000,synthetic
+ABT-SYN-01029,2026-11-14 13:17:40,CUS-SYN-0075,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,18000,4000,22000,synthetic
+ABT-SYN-01030,2026-11-10 18:32:05,CUS-SYN-0257,online,QRIS,Dibayar,Selesai,Diambil di outlet,4,50000,5000,55000,synthetic
+ABT-SYN-01031,2026-11-25 03:53:44,CUS-SYN-0039,offline,Tunai,Dibayar,Dibayar,Diambil di outlet,3,54000,0,54000,synthetic
+ABT-SYN-01032,2026-11-15 11:51:47,CUS-SYN-0169,online,QRIS,Dibayar,Diproses,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-01033,2026-11-13 18:04:29,CUS-SYN-0395,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-01034,2026-11-25 17:39:16,CUS-SYN-0112,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,25000,0,25000,synthetic
+ABT-SYN-01035,2026-11-07 02:21:57,CUS-SYN-0408,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-01036,2026-11-30 01:14:56,CUS-SYN-0429,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,18000,0,18000,synthetic
+ABT-SYN-01037,2026-11-03 16:11:24,CUS-SYN-0478,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,19000,4000,23000,synthetic
+ABT-SYN-01038,2026-11-30 07:09:18,CUS-SYN-0008,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,9000,23000,synthetic
+ABT-SYN-01039,2026-11-15 21:45:07,CUS-SYN-0002,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-01040,2026-11-16 01:08:01,CUS-SYN-0494,online,QRIS,Dibayar,Dibayar,Kurir,3,48000,5000,53000,synthetic
+ABT-SYN-01041,2026-11-16 21:38:56,CUS-SYN-0302,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-01042,2026-11-28 08:09:45,CUS-SYN-0422,online,QRIS,Dibayar,Selesai,Kurir,1,8000,5000,13000,synthetic
+ABT-SYN-01043,2026-11-02 10:47:12,CUS-SYN-0431,online,QRIS,Dibayar,Diproses,Kurir,3,34000,0,34000,synthetic
+ABT-SYN-01044,2026-11-21 19:38:37,CUS-SYN-0216,online,QRIS,Dibayar,Selesai,Kurir,3,47000,4000,51000,synthetic
+ABT-SYN-01045,2026-11-09 04:09:35,CUS-SYN-0248,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,58000,9000,67000,synthetic
+ABT-SYN-01046,2026-11-27 23:21:18,CUS-SYN-0137,online,QRIS,Dibayar,Selesai,Kurir,3,63000,0,63000,synthetic
+ABT-SYN-01047,2026-11-24 15:17:22,CUS-SYN-0051,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,1,14000,12000,26000,synthetic
+ABT-SYN-01048,2026-11-15 05:00:07,CUS-SYN-0073,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-01049,2026-11-14 06:17:03,CUS-SYN-0105,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-01050,2026-11-23 02:12:26,CUS-SYN-0256,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,3,50000,4000,54000,synthetic
+ABT-SYN-01051,2026-11-11 10:32:24,CUS-SYN-0170,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-01052,2026-11-16 08:19:54,CUS-SYN-0328,online,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,16000,12000,28000,synthetic
+ABT-SYN-01053,2026-11-10 23:09:28,CUS-SYN-0229,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,65000,0,65000,synthetic
+ABT-SYN-01054,2026-11-25 19:29:25,CUS-SYN-0183,online,QRIS,Gagal,Dibatalkan,Kurir,2,27000,5000,32000,synthetic
+ABT-SYN-01055,2026-11-02 17:03:20,CUS-SYN-0374,online,QRIS,Dibayar,Selesai,Kurir,2,32000,0,32000,synthetic
+ABT-SYN-01056,2026-11-20 01:49:37,CUS-SYN-0391,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-01057,2026-11-30 11:33:05,CUS-SYN-0048,online,QRIS,Dibayar,Selesai,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-01058,2026-11-17 15:23:31,CUS-SYN-0297,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,31000,0,31000,synthetic
+ABT-SYN-01059,2026-11-08 01:01:32,CUS-SYN-0419,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,24000,10000,34000,synthetic
+ABT-SYN-01060,2026-11-19 01:13:41,CUS-SYN-0155,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,18000,9000,27000,synthetic
+ABT-SYN-01061,2026-11-07 16:35:07,CUS-SYN-0291,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-01062,2026-11-19 15:14:58,CUS-SYN-0112,online,QRIS,Dibayar,Diproses,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-01063,2026-11-02 04:29:20,CUS-SYN-0475,online,QRIS,Dibayar,Selesai,Kurir,1,18000,5000,23000,synthetic
+ABT-SYN-01064,2026-11-14 17:48:24,CUS-SYN-0359,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,22000,4000,26000,synthetic
+ABT-SYN-01065,2026-11-25 18:48:46,CUS-SYN-0352,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,46000,16000,62000,synthetic
+ABT-SYN-01066,2026-11-04 14:27:19,CUS-SYN-0499,online,QRIS,Dibayar,Dibayar,Kurir,1,16000,5000,21000,synthetic
+ABT-SYN-01067,2026-11-03 13:01:21,CUS-SYN-0348,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-01068,2026-11-15 12:50:38,CUS-SYN-0134,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,3,48000,0,48000,synthetic
+ABT-SYN-01069,2026-11-13 11:10:40,CUS-SYN-0227,online,QRIS,Dibayar,Dibayar,Kurir,1,21000,9000,30000,synthetic
+ABT-SYN-01070,2026-11-13 06:29:59,CUS-SYN-0273,online,QRIS,Gagal,Dibatalkan,Kurir,2,31000,5000,36000,synthetic
+ABT-SYN-01071,2026-11-26 20:40:10,CUS-SYN-0109,online,QRIS,Dibayar,Selesai,Kurir,1,16000,0,16000,synthetic
+ABT-SYN-01072,2026-11-22 07:28:03,CUS-SYN-0311,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,3,45000,0,45000,synthetic
+ABT-SYN-01073,2026-11-07 11:25:52,CUS-SYN-0398,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-01074,2026-11-27 18:28:30,CUS-SYN-0192,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,21000,5000,26000,synthetic
+ABT-SYN-01075,2026-11-02 06:11:47,CUS-SYN-0203,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,2,20000,5000,25000,synthetic
+ABT-SYN-01076,2026-11-26 01:54:52,CUS-SYN-0492,online,QRIS,Dibayar,Selesai,Kurir,1,8000,5000,13000,synthetic
+ABT-SYN-01077,2026-11-03 17:52:48,CUS-SYN-0417,offline,Tunai,Dibayar,Selesai,Diambil di outlet,4,64000,4000,68000,synthetic
+ABT-SYN-01078,2026-11-20 09:10:02,CUS-SYN-0228,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,14000,4000,18000,synthetic
+ABT-SYN-01079,2026-11-11 11:01:28,CUS-SYN-0042,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-01080,2026-11-13 03:50:58,CUS-SYN-0089,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,35000,0,35000,synthetic
+ABT-SYN-01081,2026-11-20 11:58:05,CUS-SYN-0471,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-01082,2026-11-18 23:58:33,CUS-SYN-0226,online,QRIS,Dibayar,Diproses,Kurir,4,67000,5000,72000,synthetic
+ABT-SYN-01083,2026-11-28 11:20:02,CUS-SYN-0203,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-01084,2026-11-16 21:22:39,CUS-SYN-0118,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-01085,2026-11-14 17:11:49,CUS-SYN-0028,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-01086,2026-11-21 01:17:20,CUS-SYN-0329,online,QRIS,Dibayar,Selesai,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-01087,2026-11-11 09:39:56,CUS-SYN-0160,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,38000,10000,48000,synthetic
+ABT-SYN-01088,2026-11-14 05:07:11,CUS-SYN-0303,online,QRIS,Dibayar,Diproses,Kurir,2,28000,4000,32000,synthetic
+ABT-SYN-01089,2026-11-23 23:45:34,CUS-SYN-0455,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,49000,0,49000,synthetic
+ABT-SYN-01090,2026-11-29 11:12:55,CUS-SYN-0325,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,1,10000,9000,19000,synthetic
+ABT-SYN-01091,2026-11-16 00:32:07,CUS-SYN-0451,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,41000,0,41000,synthetic
+ABT-SYN-01092,2026-11-24 20:38:05,CUS-SYN-0120,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-01093,2026-11-30 01:23:22,CUS-SYN-0212,online,QRIS,Dibayar,Selesai,Kurir,1,21000,0,21000,synthetic
+ABT-SYN-01094,2026-11-07 07:16:18,CUS-SYN-0215,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-01095,2026-11-19 12:43:28,CUS-SYN-0196,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,4,76000,0,76000,synthetic
+ABT-SYN-01096,2026-11-15 17:50:55,CUS-SYN-0164,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,20000,5000,25000,synthetic
+ABT-SYN-01097,2026-11-29 07:15:29,CUS-SYN-0195,online,QRIS,Dibayar,Selesai,Kurir,2,20000,0,20000,synthetic
+ABT-SYN-01098,2026-11-20 07:37:01,CUS-SYN-0353,online,QRIS,Dibayar,Selesai,Kurir,1,18000,5000,23000,synthetic
+ABT-SYN-01099,2026-11-15 18:57:12,CUS-SYN-0041,online,Tunai,Dibayar,Selesai,Diambil di outlet,3,56000,0,56000,synthetic
+ABT-SYN-01100,2026-11-02 16:08:25,CUS-SYN-0445,online,QRIS,Dibayar,Selesai,Kurir,2,33000,0,33000,synthetic
+ABT-SYN-01101,2026-11-09 13:49:11,CUS-SYN-0058,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-01102,2026-11-18 01:45:49,CUS-SYN-0269,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,32000,0,32000,synthetic
+ABT-SYN-01103,2026-11-12 18:50:34,CUS-SYN-0075,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-01104,2026-11-10 15:24:06,CUS-SYN-0493,offline,Tunai,Dibayar,Selesai,Diambil di outlet,2,42000,16000,58000,synthetic
+ABT-SYN-01105,2026-11-19 05:12:14,CUS-SYN-0087,online,QRIS,Dibayar,Diproses,Kurir,5,98000,4000,102000,synthetic
+ABT-SYN-01106,2026-11-17 00:16:57,CUS-SYN-0349,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,38000,5000,43000,synthetic
+ABT-SYN-01107,2026-11-24 14:52:42,CUS-SYN-0157,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-01108,2026-11-22 02:43:21,CUS-SYN-0085,online,QRIS,Dibayar,Diproses,Kurir,1,16000,9000,25000,synthetic
+ABT-SYN-01109,2026-11-27 11:41:25,CUS-SYN-0329,online,QRIS,Dibayar,Selesai,Kurir,1,14000,9000,23000,synthetic
+ABT-SYN-01110,2026-11-04 00:46:23,CUS-SYN-0359,online,QRIS,Dibayar,Selesai,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-01111,2026-11-19 18:33:44,CUS-SYN-0228,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,4000,0,4000,synthetic
+ABT-SYN-01112,2026-11-12 00:05:18,CUS-SYN-0458,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,24000,0,24000,synthetic
+ABT-SYN-01113,2026-11-23 16:40:32,CUS-SYN-0182,online,QRIS,Dibayar,Diproses,Kurir,1,21000,5000,26000,synthetic
+ABT-SYN-01114,2026-11-04 09:53:07,CUS-SYN-0044,online,QRIS,Dibayar,Selesai,Kurir,1,10000,9000,19000,synthetic
+ABT-SYN-01115,2026-11-29 06:31:27,CUS-SYN-0077,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-01116,2026-11-20 14:51:58,CUS-SYN-0215,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,6,107000,9000,116000,synthetic
+ABT-SYN-01117,2026-11-16 05:26:46,CUS-SYN-0118,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,1,23000,5000,28000,synthetic
+ABT-SYN-01118,2026-11-17 10:18:37,CUS-SYN-0128,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,15000,5000,20000,synthetic
+ABT-SYN-01119,2026-11-16 15:08:31,CUS-SYN-0377,online,QRIS,Dibayar,Dibayar,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-01120,2026-11-22 14:50:43,CUS-SYN-0297,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,53000,12000,65000,synthetic
+ABT-SYN-01121,2026-11-29 00:05:10,CUS-SYN-0475,offline,Tunai,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,18000,0,18000,synthetic
+ABT-SYN-01122,2026-11-13 17:24:00,CUS-SYN-0149,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,38000,0,38000,synthetic
+ABT-SYN-01123,2026-11-05 02:00:48,CUS-SYN-0488,offline,QRIS,Dibayar,Dibayar,Diambil di outlet,2,28000,4000,32000,synthetic
+ABT-SYN-01124,2026-11-24 23:24:44,CUS-SYN-0114,online,QRIS,Dibayar,Selesai,Kurir,2,42000,5000,47000,synthetic
+ABT-SYN-01125,2026-11-22 09:41:19,CUS-SYN-0265,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-01126,2026-11-27 00:24:25,CUS-SYN-0040,offline,Tunai,Dibayar,Diproses,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-01127,2026-11-22 05:04:01,CUS-SYN-0109,online,QRIS,Dibayar,Selesai,Kurir,4,40000,5000,45000,synthetic
+ABT-SYN-01128,2026-11-21 00:25:41,CUS-SYN-0219,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,4000,8000,12000,synthetic
+ABT-SYN-01129,2026-11-30 04:54:14,CUS-SYN-0116,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-01130,2026-11-11 00:03:30,CUS-SYN-0428,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,30000,0,30000,synthetic
+ABT-SYN-01131,2026-11-08 03:58:44,CUS-SYN-0102,online,QRIS,Dibayar,Selesai,Kurir,1,16000,5000,21000,synthetic
+ABT-SYN-01132,2026-11-27 04:35:02,CUS-SYN-0091,online,QRIS,Dibayar,Selesai,Kurir,2,28000,4000,32000,synthetic
+ABT-SYN-01133,2026-11-06 11:02:10,CUS-SYN-0277,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-01134,2026-11-03 20:02:52,CUS-SYN-0189,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,1,19000,5000,24000,synthetic
+ABT-SYN-01135,2026-11-16 08:21:24,CUS-SYN-0135,online,QRIS,Dibayar,Diproses,Kurir,3,24000,0,24000,synthetic
+ABT-SYN-01136,2026-11-02 17:14:21,CUS-SYN-0340,offline,Tunai,Dibayar,Selesai,Diambil di outlet,3,42000,0,42000,synthetic
+ABT-SYN-01137,2026-11-03 11:00:19,CUS-SYN-0235,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-01138,2026-11-24 21:38:41,CUS-SYN-0386,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,2,26000,0,26000,synthetic
+ABT-SYN-01139,2026-11-10 15:16:20,CUS-SYN-0369,offline,Tunai,Dibayar,Diproses,Diambil di outlet,3,38000,5000,43000,synthetic
+ABT-SYN-01140,2026-11-29 19:50:59,CUS-SYN-0064,offline,QRIS,Dibayar,Selesai,Diambil di outlet,3,63000,5000,68000,synthetic
+ABT-SYN-01141,2026-11-13 05:07:04,CUS-SYN-0385,online,QRIS,Dibayar,Diproses,Kurir,1,16000,12000,28000,synthetic
+ABT-SYN-01142,2026-11-26 14:01:50,CUS-SYN-0220,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-01143,2026-11-19 05:42:29,CUS-SYN-0141,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-01144,2026-11-11 20:45:01,CUS-SYN-0333,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,10000,5000,15000,synthetic
+ABT-SYN-01145,2026-11-04 22:15:54,CUS-SYN-0100,online,QRIS,Dibayar,Selesai,Kurir,1,10000,5000,15000,synthetic
+ABT-SYN-01146,2026-11-03 03:24:18,CUS-SYN-0091,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,19000,0,19000,synthetic
+ABT-SYN-01147,2026-11-05 00:15:50,CUS-SYN-0232,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,28000,0,28000,synthetic
+ABT-SYN-01148,2026-11-21 19:47:01,CUS-SYN-0257,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-01149,2026-11-13 18:46:35,CUS-SYN-0192,offline,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,18000,4000,22000,synthetic
+ABT-SYN-01150,2026-11-20 17:56:36,CUS-SYN-0077,online,QRIS,Dibayar,Diproses,Kurir,1,19000,17000,36000,synthetic
+ABT-SYN-01151,2026-11-05 12:15:43,CUS-SYN-0332,online,QRIS,Dibayar,Diproses,Kurir,3,36000,0,36000,synthetic
+ABT-SYN-01152,2026-11-23 00:54:58,CUS-SYN-0358,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,23000,0,23000,synthetic
+ABT-SYN-01153,2026-11-08 19:36:38,CUS-SYN-0456,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,3,49000,4000,53000,synthetic
+ABT-SYN-01154,2026-11-25 16:16:04,CUS-SYN-0360,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-01155,2026-11-09 06:35:52,CUS-SYN-0235,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,16000,0,16000,synthetic
+ABT-SYN-01156,2026-11-30 16:04:16,CUS-SYN-0300,online,QRIS,Dibayar,Diproses,Kurir,2,33000,12000,45000,synthetic
+ABT-SYN-01157,2026-11-01 13:53:12,CUS-SYN-0025,online,QRIS,Dibayar,Diproses,Kurir,1,18000,17000,35000,synthetic
+ABT-SYN-01158,2026-11-17 21:45:25,CUS-SYN-0359,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,20000,0,20000,synthetic
+ABT-SYN-01159,2026-11-28 12:43:22,CUS-SYN-0266,online,QRIS,Dibayar,Selesai,Diambil di outlet,2,27000,0,27000,synthetic
+ABT-SYN-01160,2026-11-23 04:20:41,CUS-SYN-0258,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,42000,4000,46000,synthetic
+ABT-SYN-01161,2026-11-16 13:22:15,CUS-SYN-0465,online,QRIS,Dibayar,Selesai,Kurir,1,18000,10000,28000,synthetic
+ABT-SYN-01162,2026-11-29 21:16:49,CUS-SYN-0467,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,28000,0,28000,synthetic
+ABT-SYN-01163,2026-11-07 00:51:27,CUS-SYN-0081,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-01164,2026-11-30 09:15:58,CUS-SYN-0388,online,QRIS,Dibayar,Selesai,Kurir,1,19000,0,19000,synthetic
+ABT-SYN-01165,2026-11-15 00:49:49,CUS-SYN-0434,offline,Tunai,Dibayar,Diproses,Diambil di outlet,3,44000,0,44000,synthetic
+ABT-SYN-01166,2026-11-07 06:32:18,CUS-SYN-0313,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,32000,17000,49000,synthetic
+ABT-SYN-01167,2026-11-09 08:15:39,CUS-SYN-0383,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,42000,0,42000,synthetic
+ABT-SYN-01168,2026-11-07 11:25:13,CUS-SYN-0468,online,QRIS,Dibayar,Selesai,Diambil di outlet,3,52000,4000,56000,synthetic
+ABT-SYN-01169,2026-11-13 03:17:56,CUS-SYN-0287,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,1,16000,4000,20000,synthetic
+ABT-SYN-01170,2026-11-07 21:32:46,CUS-SYN-0304,offline,QRIS,Dibayar,Diproses,Diambil di outlet,2,42000,0,42000,synthetic
+ABT-SYN-01171,2026-11-13 01:21:39,CUS-SYN-0065,online,QRIS,Dibayar,Diproses,Kurir,2,20000,0,20000,synthetic
+ABT-SYN-01172,2026-11-28 04:03:00,CUS-SYN-0307,offline,Tunai,Dibayar,Selesai,Diambil di outlet,1,23000,0,23000,synthetic
+ABT-SYN-01173,2026-11-22 09:04:33,CUS-SYN-0031,online,QRIS,Dibayar,Dibayar,Kurir,3,47000,0,47000,synthetic
+ABT-SYN-01174,2026-11-09 00:28:17,CUS-SYN-0375,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,18000,0,18000,synthetic
+ABT-SYN-01175,2026-11-21 07:23:24,CUS-SYN-0212,online,QRIS,Dibayar,Selesai,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-01176,2026-11-02 06:23:40,CUS-SYN-0353,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-01177,2026-11-25 15:30:29,CUS-SYN-0227,online,Tunai,Dibayar,Diproses,Diambil di outlet,3,44000,0,44000,synthetic
+ABT-SYN-01178,2026-11-25 22:01:44,CUS-SYN-0304,online,QRIS,Dibayar,Selesai,Diambil di outlet,1,8000,0,8000,synthetic
+ABT-SYN-01179,2026-11-22 14:26:35,CUS-SYN-0060,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,4,67000,0,67000,synthetic
+ABT-SYN-01180,2026-11-27 05:35:13,CUS-SYN-0361,offline,Tunai,Dibayar,Selesai,Diambil di outlet,3,44000,0,44000,synthetic
+ABT-SYN-01181,2026-11-07 07:53:20,CUS-SYN-0284,online,QRIS,Menunggu pembayaran,Menunggu pembayaran,Kurir,1,10000,0,10000,synthetic
+ABT-SYN-01182,2026-11-01 13:17:05,CUS-SYN-0391,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,0,14000,synthetic
+ABT-SYN-01183,2026-11-22 04:31:28,CUS-SYN-0434,online,QRIS,Gagal,Dibatalkan,Kurir,1,14000,4000,18000,synthetic
+ABT-SYN-01184,2026-11-07 03:40:23,CUS-SYN-0365,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,30000,0,30000,synthetic
+ABT-SYN-01185,2026-11-20 23:59:37,CUS-SYN-0088,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,16000,12000,28000,synthetic
+ABT-SYN-01186,2026-11-15 14:33:55,CUS-SYN-0171,offline,QRIS,Dibayar,Diproses,Diambil di outlet,1,19000,4000,23000,synthetic
+ABT-SYN-01187,2026-11-04 22:06:37,CUS-SYN-0474,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,3,51000,5000,56000,synthetic
+ABT-SYN-01188,2026-11-05 03:46:37,CUS-SYN-0173,online,QRIS,Dibayar,Diproses,Kurir,1,4000,0,4000,synthetic
+ABT-SYN-01189,2026-11-26 12:57:03,CUS-SYN-0092,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,14000,5000,19000,synthetic
+ABT-SYN-01190,2026-11-14 11:26:26,CUS-SYN-0199,offline,Tunai,Dibayar,Siap diambil/diserahkan ke kurir,Diambil di outlet,1,10000,0,10000,synthetic
+ABT-SYN-01191,2026-11-21 18:28:48,CUS-SYN-0103,offline,QRIS,Dibayar,Selesai,Diambil di outlet,1,21000,0,21000,synthetic
+ABT-SYN-01192,2026-11-24 15:11:17,CUS-SYN-0497,online,QRIS,Dibayar,Diproses,Kurir,1,8000,16000,24000,synthetic
+ABT-SYN-01193,2026-11-01 10:57:30,CUS-SYN-0082,online,QRIS,Dibayar,Diproses,Diambil di outlet,1,16000,9000,25000,synthetic
+ABT-SYN-01194,2026-11-21 00:14:50,CUS-SYN-0188,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,2,33000,0,33000,synthetic
+ABT-SYN-01195,2026-11-29 05:45:30,CUS-SYN-0196,offline,QRIS,Menunggu pembayaran,Menunggu pembayaran,Diambil di outlet,3,36000,0,36000,synthetic
+ABT-SYN-01196,2026-11-27 12:27:43,CUS-SYN-0469,online,QRIS,Dibayar,Selesai,Kurir,2,37000,0,37000,synthetic
+ABT-SYN-01197,2026-11-02 16:07:14,CUS-SYN-0090,offline,QRIS,Dibayar,Selesai,Diambil di outlet,2,39000,0,39000,synthetic
+ABT-SYN-01198,2026-11-12 17:24:22,CUS-SYN-0058,online,QRIS,Dibayar,Siap diambil/diserahkan ke kurir,Kurir,3,52000,0,52000,synthetic
+ABT-SYN-01199,2026-11-28 23:17:00,CUS-SYN-0353,online,QRIS,Dibayar,Selesai,Kurir,1,23000,0,23000,synthetic
+ABT-SYN-01200,2026-11-21 01:51:43,CUS-SYN-0100,online,QRIS,Dibayar,Selesai,Kurir,2,36000,0,36000,synthetic
+ABT-SYN-00001,2026-11-04 01:06:01,CUS-SYN-0387,online,QRIS,Dibayar,Selesai,Kurir,2,35000,9000,44000,synthetic

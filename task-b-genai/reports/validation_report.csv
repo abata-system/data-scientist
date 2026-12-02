@@ -1,0 +1,11 @@
+validation_rule,passed,records_checked,notes,status
+question_id unik,True,340,Setiap pertanyaan memiliki ID unik.,PASS
+question_text tidak kosong,True,340,Tidak ada teks pertanyaan kosong.,PASS
+tidak ada pertanyaan duplikat,True,340,Teks pertanyaan unik setelah cleaning.,PASS
+label sesuai taxonomy,True,340,Seluruh label termasuk empat intent yang disepakati.,PASS
+satu scenario satu intent,True,40,Setiap kelompok skenario hanya memiliki satu label intent.,PASS
+seluruh data ditandai sintetis,True,340,Tidak ada data pelanggan nyata.,PASS
+seluruh intent ada di train,True,272,Keempat intent muncul pada data latih.,PASS
+seluruh intent ada di test,True,68,Keempat intent muncul pada data uji.,PASS
+tidak ada scenario leakage,True,340,Satu scenario_id tidak muncul di train dan test sekaligus.,PASS
+train dan test tidak tumpang tindih ID,True,340,ID pertanyaan train dan test terpisah.,PASS

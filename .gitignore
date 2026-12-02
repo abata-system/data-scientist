@@ -1,0 +1,17 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Secrets
+.streamlit/secrets.toml
+.env
+.env.*
+
+# OS/editor files
+Thumbs.db
+.vscode/

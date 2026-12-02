@@ -1,0 +1,5 @@
+intent,count,percentage,max_min_imbalance_ratio,imbalance_flag
+tanya_produk,120,35.29,2.4,IMBALANCED
+pemesanan,100,29.41,2.4,IMBALANCED
+keluhan,70,20.59,2.4,IMBALANCED
+lainnya,50,14.71,2.4,IMBALANCED

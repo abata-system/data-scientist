@@ -1,0 +1,16 @@
+validation_rule,passed,records_checked,notes,status
+order_id unik,True,1200,Tidak ada order_id duplikat.,PASS
+order_item_id unik,True,1739,Tidak ada order_item_id duplikat.,PASS
+order_addon_id unik,True,695,Tidak ada order_addon_id duplikat.,PASS
+quantity item positif,True,1739,Seluruh quantity item > 0.,PASS
+quantity add-on positif,True,695,Seluruh quantity add-on > 0.,PASS
+FK order item valid,True,1739,Semua order_id pada detail item tersedia di orders.,PASS
+FK menu valid,True,1739,Semua menu_id pada detail item tersedia di katalog.,PASS
+FK add-on valid,True,695,Semua addon_id tersedia di katalog.,PASS
+FK order add-on valid,True,695,Semua order_id pada detail add-on tersedia di orders.,PASS
+Payment status valid,True,1200,Status pembayaran berada dalam daftar nilai yang diizinkan.,PASS
+Order status valid,True,1200,Status pesanan berada dalam daftar nilai yang diizinkan.,PASS
+Total order konsisten,True,1200,Total order sama dengan subtotal item + subtotal add-on.,PASS
+Tanggal order valid,True,1200,Seluruh tanggal dapat dibaca.,PASS
+Harga menu positif,True,10,Seluruh harga katalog bernilai positif.,PASS
+Sumber pesanan terstandar,True,1200,Nilai sumber pesanan sesuai daftar yang diizinkan.,PASS

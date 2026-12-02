@@ -1,0 +1,24 @@
+{
+  "dataset": "customer_questions_raw.csv",
+  "row_count": 342,
+  "column_count": 7,
+  "missing_question_text": 1,
+  "duplicate_rows": 0,
+  "duplicate_question_text": 1,
+  "missing_intent": 0,
+  "noncanonical_intent_labels": 2,
+  "unique_intents": [
+    "keluhan",
+    "keluhan_pelanggan",
+    "lainnya",
+    "pemesanan",
+    "tanya produk",
+    "tanya_produk"
+  ],
+  "text_length_min": 3,
+  "text_length_median": 63.0,
+  "text_length_max": 97,
+  "data_origin_values": [
+    "synthetic"
+  ]
+}

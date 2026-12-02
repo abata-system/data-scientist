@@ -1,0 +1,39 @@
+dataset,column,data_type,definition,notes
+orders,order_id,string,ID unik pesanan sintetis.,Primary key
+orders,order_datetime,datetime,Tanggal dan waktu pesanan sintetis.,Waktu transaksi simulasi
+orders,customer_ref,string,ID pelanggan sintetis tanpa identitas pribadi.,Bukan data pelanggan nyata
+orders,order_source,category,"Sumber pesanan: Online, Offline, atau Tidak diketahui.",Kanal pesanan
+orders,payment_method,category,Metode pembayaran simulasi: QRIS atau Tunai.,Bukan integrasi pembayaran
+orders,payment_status,category,Status pembayaran simulasi.,Dibayar/Menunggu pembayaran/Gagal
+orders,order_status,category,Status proses pesanan.,Status operasional simulasi
+orders,fulfillment_method,category,Cara pemenuhan pesanan: Diambil di outlet atau Kurir.,Kurir tidak terintegrasi
+orders,total_items,integer,Total kuantitas item utama dalam satu pesanan.,Hasil agregasi detail item
+orders,items_subtotal,integer,Jumlah nilai item utama.,Rupiah
+orders,addons_subtotal,integer,Jumlah nilai add-on.,Rupiah
+orders,total_amount,integer,Jumlah nilai item utama dan add-on.,Tidak memasukkan ongkir/pajak
+orders,data_origin,string,Penanda asal data.,Selalu synthetic
+order_items,order_item_id,string,ID unik baris detail item.,Primary key
+order_items,order_id,string,ID pesanan induk.,Foreign key ke orders
+order_items,menu_id,string,ID produk pada katalog.,Foreign key ke menu_catalog
+order_items,quantity,integer,Jumlah unit produk.,Harus lebih dari nol
+order_items,unit_price,integer,Harga satuan produk.,"Rupiah, mengikuti snapshot menu"
+order_items,line_total,integer,quantity dikalikan unit_price.,Rupiah
+order_addons,order_addon_id,string,ID unik baris add-on.,Primary key
+order_addons,order_id,string,ID pesanan induk.,Foreign key ke orders
+order_addons,addon_id,string,ID add-on pada katalog.,Foreign key ke addon_catalog
+order_addons,quantity,integer,Jumlah unit add-on.,Harus lebih dari nol
+order_addons,unit_price,integer,Harga satuan add-on.,Rupiah
+order_addons,line_total,integer,quantity dikalikan unit_price.,Rupiah
+menu_catalog,menu_id,string,ID menu.,Primary key
+menu_catalog,menu_name,string,Nama produk berdasarkan gambar menu.,Perlu konfirmasi pemilik
+menu_catalog,menu_category,string,Kelompok menu.,Kategori hasil interpretasi tim
+menu_catalog,rice_type,string,Jenis nasi.,Kebuli/Putih
+menu_catalog,main_item,string,Komponen utama yang ditampilkan.,Mengikuti nama menu
+menu_catalog,price,integer,Harga yang terbaca pada gambar menu.,Rupiah; perlu konfirmasi
+menu_catalog,menu_note,string,Catatan promo atau sumber harga.,Tidak dianggap syarat promo resmi
+menu_catalog,validation_status,string,Status verifikasi harga/menu.,Perlu konfirmasi pemilik
+addon_catalog,addon_id,string,ID add-on.,Primary key
+addon_catalog,addon_name,string,Nama add-on berdasarkan gambar menu.,Perlu konfirmasi pemilik
+addon_catalog,addon_category,string,Kategori add-on.,Saus/Topping atau Minuman
+addon_catalog,price,integer,Harga yang terbaca pada gambar menu.,Rupiah; perlu konfirmasi
+menu_catalog,availability_status,string,Status ketersediaan menu yang akan dikonfirmasi oleh pemilik.,Belum dikonfirmasi; bukan status stok aktual

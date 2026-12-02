@@ -1,0 +1,4 @@
+step,rows_affected,reason
+Remove empty question,1,Pertanyaan kosong tidak dapat digunakan untuk klasifikasi.
+Normalize intent labels,0,Alias label dinormalisasi; label yang tidak dikenal dikeluarkan untuk ditinjau.
+Remove duplicate question text,1,Pertanyaan identik dipertahankan satu kali.

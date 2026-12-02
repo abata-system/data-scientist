@@ -1,0 +1,14 @@
+dataset,column,data_type,definition,notes
+menu_catalog,menu_id,string,ID menu.,Primary key
+menu_catalog,menu_name,string,Nama produk berdasarkan gambar menu.,Perlu konfirmasi pemilik
+menu_catalog,menu_category,string,Kelompok menu.,Kategori hasil interpretasi tim
+menu_catalog,rice_type,string,Jenis nasi.,Kebuli/Putih
+menu_catalog,main_item,string,Komponen utama yang ditampilkan.,Mengikuti nama menu
+menu_catalog,price,integer,Harga yang terbaca pada gambar menu.,Rupiah; perlu konfirmasi
+menu_catalog,menu_note,string,Catatan promo atau sumber harga.,Tidak dianggap syarat promo resmi
+menu_catalog,validation_status,string,Status verifikasi harga/menu.,Perlu konfirmasi pemilik
+addon_catalog,addon_id,string,ID add-on.,Primary key
+addon_catalog,addon_name,string,Nama add-on berdasarkan gambar menu.,Perlu konfirmasi pemilik
+addon_catalog,addon_category,string,Kategori add-on.,Saus/Topping atau Minuman
+addon_catalog,price,integer,Harga yang terbaca pada gambar menu.,Rupiah; perlu konfirmasi
+menu_catalog,availability_status,string,Status ketersediaan menu yang akan dikonfirmasi oleh pemilik.,Belum dikonfirmasi; bukan status stok aktual

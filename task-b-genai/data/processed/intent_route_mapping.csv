@@ -1,0 +1,5 @@
+intent,recommended_route,handling_guideline,confidence_threshold
+tanya_produk,RAG/menu knowledge source,"Jawab hanya berdasarkan katalog dan sumber yang disetujui. Jika status ketersediaan tidak tersedia/terbaru, jangan mengarang; arahkan ke admin.",Ditentukan dan dikalibrasi oleh Gen AI Engineer
+pemesanan,Order guidance / website order flow,"Berikan panduan sesuai prosedur yang disetujui. Aksi pemesanan aktual dilakukan melalui website, bukan diklaim selesai oleh chatbot.",Ditentukan dan dikalibrasi oleh Gen AI Engineer
+keluhan,Human handoff to owner/admin,"Akui keluhan secara sopan, minta informasi seperlunya melalui kanal aman, lalu teruskan kepada pemilik/admin. Jangan menjanjikan penyelesaian.",Ditentukan dan dikalibrasi oleh Gen AI Engineer
+lainnya,Out-of-scope fallback,"Tolak secara sopan dan arahkan kembali ke topik menu, harga, ketersediaan, atau prosedur pemesanan Abata.",Ditentukan dan dikalibrasi oleh Gen AI Engineer

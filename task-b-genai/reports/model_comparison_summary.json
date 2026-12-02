@@ -1,0 +1,9 @@
+{
+  "evaluation_type": "exploratory baseline comparison for DS support",
+  "test_rows": 68,
+  "same_train_test_split": true,
+  "primary_selection_metric": "f1_macro",
+  "recommended_baseline": "TF-IDF word (1,2) + Logistic Regression",
+  "recommended_baseline_f1_macro": 0.9575039715914401,
+  "caution": "Synthetic data only. Results are not evidence of real-customer performance and are not a production model selection."
+}

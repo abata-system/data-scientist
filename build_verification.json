@@ -1,0 +1,81 @@
+{
+  "project": "Abata Saudi Fried Chicken – Data Science Task A and Task B",
+  "notebooks": {
+    "task_a": {
+      "file": "task-a-website/notebooks/task_a_website.ipynb",
+      "total_cells": 45,
+      "code_cells": 21,
+      "executed_code_cells": 21,
+      "embedded_png_outputs": 9,
+      "error_outputs": 0
+    },
+    "task_b": {
+      "file": "task-b-genai/notebooks/task_b_genai.ipynb",
+      "total_cells": 60,
+      "code_cells": 24,
+      "executed_code_cells": 24,
+      "embedded_png_outputs": 8,
+      "error_outputs": 0
+    }
+  },
+  "visualizations": {
+    "task_a_png_count": 9,
+    "task_a_files": [
+      "addon_popularity.png",
+      "daily_order_trend.png",
+      "order_value_by_source.png",
+      "order_value_distribution.png",
+      "orders_by_source.png",
+      "orders_by_status.png",
+      "payment_status_distribution.png",
+      "raw_data_quality_issues.png",
+      "top_10_menu_quantity.png"
+    ],
+    "task_b_png_count": 8,
+    "task_b_files": [
+      "class_distribution.png",
+      "cleaning_row_comparison.png",
+      "confusion_matrix_model_1.png",
+      "confusion_matrix_model_2.png",
+      "data_quality_issues.png",
+      "model_metric_comparison.png",
+      "per_class_f1_comparison.png",
+      "train_test_class_distribution.png"
+    ]
+  },
+  "data_validation": {
+    "task_a_passed": 15,
+    "task_a_total": 15,
+    "task_b_passed": 10,
+    "task_b_total": 10
+  },
+  "tests": {
+    "task_a": {
+      "returncode": 0,
+      "summary": "\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m                                                                      [100%]\u001b[0m\n\u001b[32m\u001b[32m\u001b[1m3 passed\u001b[0m\u001b[32m in 0.07s\u001b[0m\u001b[0m"
+    },
+    "task_b": {
+      "returncode": 0,
+      "summary": "\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m                                                                     [100%]\u001b[0m\n\u001b[32m\u001b[32m\u001b[1m4 passed\u001b[0m\u001b[32m in 0.78s\u001b[0m\u001b[0m"
+    }
+  },
+  "task_b_split_integrity": {
+    "test_size_target": 0.2,
+    "random_state": 42,
+    "train_rows": 272,
+    "test_rows": 68,
+    "scenario_group_overlap_count": 0,
+    "scenario_group_overlap": [],
+    "all_intents_in_train": true,
+    "all_intents_in_test": true,
+    "split_strategy": "stratified-by-intent group split; scenario_id is kept wholly in one split"
+  },
+  "removed_cache_directories": [
+    "task-b-genai/src/__pycache__",
+    "task-b-genai/tests/__pycache__",
+    "task-a-website/src/__pycache__",
+    "task-a-website/tests/__pycache__",
+    "task-a-website/.pytest_cache",
+    "task-b-genai/.pytest_cache"
+  ]
+}

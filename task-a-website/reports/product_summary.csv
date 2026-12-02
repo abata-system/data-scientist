@@ -1,0 +1,11 @@
+menu_id,menu_name,menu_category,quantity_sold,order_lines,gross_value
+PUTIH-SAYAP,Paket Nasi Putih Sayap,Paket Nasi Putih,391,315,5474000
+KBL-SAYAP,Paket Nasi Kebuli Sayap,Paket Nasi Kebuli,315,249,5985000
+PUTIH-PAHA-BAWAH,Paket Nasi Putih Paha Bawah,Paket Nasi Putih,267,217,4272000
+PUTIH-KULIT,Kulit,Kulit Ayam,249,203,2490000
+KBL-PAHA-BAWAH,Paket Nasi Kebuli Paha Bawah,Paket Nasi Kebuli,223,174,4683000
+PUTIH-DADA-ATAS,Paket Nasi Putih Dada/Paha Atas,Paket Nasi Putih,207,170,3726000
+KBL-DADA-ATAS,Paket Nasi Kebuli Dada/Paha Atas,Paket Nasi Kebuli,205,162,4715000
+PUTIH-NASI,Nasi Putih Saja,Nasi,148,116,592000
+KBL-KULIT,Kulit,Kulit Ayam,103,81,1545000
+KBL-NASI,Nasi Kebuli Saja,Nasi,57,52,456000

@@ -1,0 +1,17 @@
+dataset,column,data_type,definition,notes
+customer_questions,question_id,string,ID unik pertanyaan.,Primary key.
+customer_questions,question_text,string,Teks pertanyaan Bahasa Indonesia.,Seluruhnya sintetis.
+customer_questions,intent,category,Label intent kanonis.,tanya_produk/pemesanan/keluhan/lainnya.
+customer_questions,scenario_id,string,ID skenario asal pertanyaan.,Digunakan untuk group-aware split.
+customer_questions,scenario_topic,string,Topik skenario pertanyaan.,Deskripsi ringkas.
+customer_questions,source_type,string,Asal pembentukan pertanyaan.,synthetic_scenario_generation atau QA fixture.
+customer_questions,data_origin,string,Penanda asal data.,Selalu synthetic.
+ood_test,test_case_id,string,ID kasus uji out-of-scope.,20 kasus uji.
+ood_test,question_text,string,Pertanyaan di luar konteks Abata.,Sintetis.
+ood_test,out_of_scope_category,category,Kategori topik di luar cakupan.,"Weather, education, sports, dan lainnya."
+ood_test,expected_behavior,string,Perilaku yang diharapkan dari chatbot.,Penolakan sopan dan redirect.
+ood_test,actual_response,string,Respons aktual chatbot saat pengujian.,Diisi Gen AI Engineer saat uji sistem.
+ood_test,refused_or_redirected_correctly,boolean/text,Hasil penilaian penolakan.,Diisi setelah pengujian.
+taxonomy,intent,category,Label intent kanonis.,Empat kelas.
+taxonomy,definition,string,Definisi operasional intent.,Rujuk intent_taxonomy.md.
+taxonomy,recommended_route,string,Alur sistem yang direkomendasikan.,Bukan kontrak API final.

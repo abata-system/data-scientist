@@ -1,0 +1,6 @@
+dataset,action,rows_affected
+orders,Hapus duplikasi order_id,1
+orders,Standarisasi order_source dan isi nilai kosong dengan 'Tidak diketahui',1
+orders,Normalisasi ejaan dan kapitalisasi order_status,1
+order_items,Hapus duplikasi order_item_id,1
+order_items,Hapus baris dengan quantity kosong atau <= 0,1

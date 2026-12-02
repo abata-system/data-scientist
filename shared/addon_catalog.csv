@@ -1,0 +1,7 @@
+addon_id,addon_name,addon_category,price,data_source,validation_status,is_synthetic
+ADD-GARLIC,Garlic,Saus/Topping,5000,Gambar menu Abata yang diberikan pengguna,Perlu konfirmasi pemilik,False
+ADD-TARTAR,Tar-tar,Saus/Topping,5000,Gambar menu Abata yang diberikan pengguna,Perlu konfirmasi pemilik,False
+ADD-CHEESE,Cheese,Saus/Topping,4000,Gambar menu Abata yang diberikan pengguna,Perlu konfirmasi pemilik,False
+ADD-GEPREK,Sambal Geprek,Saus/Topping,4000,Gambar menu Abata yang diberikan pengguna,Perlu konfirmasi pemilik,False
+ADD-HIJAU,Sambal Hijau,Saus/Topping,5000,Gambar menu Abata yang diberikan pengguna,Perlu konfirmasi pemilik,False
+ADD-SUSU-KURMA,Susu Kurma,Minuman,12000,Gambar menu Abata yang diberikan pengguna,Perlu konfirmasi pemilik,False

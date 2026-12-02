@@ -1,0 +1,6 @@
+dataset,row_count,column_count,missing_cells,duplicate_rows,duplicate_primary_key,columns
+orders,1201,13,1,1,1,"order_id, order_datetime, customer_ref, order_source, payment_method, payment_status, order_status, fulfillment_method, total_items, items_subtotal, addons_subtotal, total_amount, data_origin"
+order_items,1741,6,0,1,1,"order_item_id, order_id, menu_id, quantity, unit_price, line_total"
+order_addons,695,6,0,0,0,"order_addon_id, order_id, addon_id, quantity, unit_price, line_total"
+menu,10,11,0,0,0,"menu_id, menu_name, menu_category, rice_type, main_item, price, menu_note, data_source, validation_status, availability_status, is_synthetic"
+addon_catalog,6,7,0,0,0,"addon_id, addon_name, addon_category, price, data_source, validation_status, is_synthetic"

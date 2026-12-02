@@ -1,0 +1,11 @@
+{
+  "data_status": "SYNTHETIC - NOT ACTUAL UMKM TRANSACTIONS",
+  "period_start": "2026-11-01",
+  "period_end": "2026-11-30",
+  "order_count": 1200,
+  "paid_order_count": 1033,
+  "gross_order_value_simulation": 37770000,
+  "paid_order_value_simulation": 32859000,
+  "average_paid_order_value_simulation": 31809.293320425943,
+  "order_source_count": 3
+}

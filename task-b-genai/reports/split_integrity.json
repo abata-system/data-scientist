@@ -1,0 +1,11 @@
+{
+  "test_size_target": 0.2,
+  "random_state": 42,
+  "train_rows": 272,
+  "test_rows": 68,
+  "scenario_group_overlap_count": 0,
+  "scenario_group_overlap": [],
+  "all_intents_in_train": true,
+  "all_intents_in_test": true,
+  "split_strategy": "stratified-by-intent group split; scenario_id is kept wholly in one split"
+}

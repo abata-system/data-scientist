@@ -1,0 +1,7 @@
+order_status,order_count,order_value
+Dibatalkan,54,1439000
+Dibayar,84,2711000
+Diproses,218,6848000
+Menunggu pembayaran,113,3472000
+Selesai,563,17922000
+Siap diambil/diserahkan ke kurir,168,5378000
