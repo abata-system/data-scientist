@@ -53,8 +53,6 @@ data-science/
 
 Mendukung katalog menu, add-on, pesanan online/offline, dan pengelolaan pesanan. Meliputi identifikasi kebutuhan data, business questions, data gathering, pembuatan data pesanan sintetis, assessing, cleaning, data dictionary, analisis deskriptif, visualisasi, validasi, dokumentasi, handover, serta dashboard Streamlit sebagai pengembangan pendukung.
 
-Dashboard: [Abata Data Science Dashboard](https://appapppy-vlfd3uefnzxeklezwakvnz.streamlit.app/)
-
 Dokumentasi: [task-a-website/README.md](task-a-website/README.md).
 
 ### Task B – Data for Gen AI
